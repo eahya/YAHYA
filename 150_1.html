@@ -1,0 +1,4090 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>امتحان التحدي الشامل في مبادئ التسويق — 150 سؤالاً مع التصحيح الفوري</title>
+  <style>
+    :root {
+      --bg: #081219;
+      --bg-elev: #0f1f2b;
+      --surface: #132836;
+      --surface-2: #193446;
+      --border: #25485e;
+      --text: #eef6f8;
+      --muted: #98b4c4;
+      --primary: #14b8a6;
+      --primary-dark: #0d9488;
+      --primary-glow: rgba(20, 184, 166, 0.22);
+      --gold: #f59e0b;
+      --gold-soft: rgba(245, 158, 11, 0.16);
+      --ok: #10b981;
+      --ok-soft: rgba(16, 185, 129, 0.15);
+      --err: #ef4444;
+      --err-soft: rgba(239, 68, 68, 0.15);
+      --radius: 16px;
+      --shadow: 0 18px 45px rgba(0, 0, 0, 0.38);
+    }
+
+    body.light {
+      --bg: #f1f6f8;
+      --bg-elev: #ffffff;
+      --surface: #ffffff;
+      --surface-2: #e7f0f3;
+      --border: #c9dce2;
+      --text: #10252f;
+      --muted: #4d6a78;
+      --primary: #0f766e;
+      --primary-dark: #0d5e58;
+      --primary-glow: rgba(15, 118, 110, 0.14);
+      --gold: #c97b1e;
+      --gold-soft: rgba(201, 123, 30, 0.12);
+      --ok: #059669;
+      --ok-soft: rgba(5, 150, 105, 0.11);
+      --err: #dc2626;
+      --err-soft: rgba(220, 38, 38, 0.1);
+      --shadow: 0 12px 30px rgba(15, 42, 56, 0.08);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Noto Kufi Arabic", "Noto Sans Arabic", "Cairo", "Tajawal", system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+      transition: background 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(20, 184, 166, 0.12), transparent 36%),
+        radial-gradient(circle at 88% 85%, rgba(245, 158, 11, 0.09), transparent 38%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .app {
+      position: relative;
+      z-index: 1;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 16px 16px 40px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Top Bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 0;
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), #0e7490);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 14px;
+      box-shadow: 0 4px 14px var(--primary-glow);
+      flex-shrink: 0;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .icon-btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.15s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    .hidden { display: none !important; }
+
+    /* Cards */
+    .panel {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      animation: fadeUp 0.28s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Start Screen */
+    .hero {
+      text-align: center;
+      padding: 18px 8px 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(22px, 4.2vw, 34px);
+      font-weight: 900;
+      line-height: 1.3;
+    }
+
+    .hero p {
+      margin: 0 auto 22px;
+      max-width: 660px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .stat-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .stat-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 14px 12px;
+      text-align: center;
+    }
+
+    .stat-box .num {
+      font-size: 24px;
+      font-weight: 900;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    .stat-box .lbl {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    .config-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+      text-align: start;
+    }
+
+    .config-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .config-card h3 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .mode-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 11px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .mode-option:last-child { margin-bottom: 0; }
+    .mode-option.active {
+      border-color: var(--primary);
+      background: var(--primary-glow);
+    }
+
+    .mode-option input { margin-top: 4px; accent-color: var(--primary); }
+    .mode-title { font-weight: 800; font-size: 13.5px; display: block; }
+    .mode-desc { font-size: 12px; color: var(--muted); display: block; }
+
+    select.styled-select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 2px;
+    }
+
+    .toggle-row input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), #0e7490);
+      color: #ffffff;
+      border: none;
+      border-radius: 13px;
+      padding: 13px 28px;
+      font-family: inherit;
+      font-size: 15.5px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 10px 26px var(--primary-glow);
+      transition: transform 0.16s ease, filter 0.2s ease;
+    }
+
+    .btn-primary:hover { transform: translateY(-2px); filter: brightness(1.06); }
+    .btn-primary:active { transform: translateY(0); }
+
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 20px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: border-color 0.2s, transform 0.15s;
+    }
+
+    .btn-secondary:hover { border-color: var(--primary); transform: translateY(-1px); }
+    .btn-secondary:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), #d97706);
+      color: #111;
+      border: none;
+      border-radius: 12px;
+      padding: 11px 20px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    /* Exam HUD */
+    .hud {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .hud-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hud-chip.timer { color: var(--gold); border-color: rgba(245, 158, 11, 0.35); }
+    .hud-chip.timer.danger { color: var(--err); border-color: var(--err); animation: pulse 1s infinite; }
+    .hud-chip.streak { color: var(--ok); }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.55; }
+    }
+
+    .progress-wrap {
+      width: 100%;
+      height: 9px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), var(--gold));
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    /* Question Card */
+    .q-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .q-tags {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+
+    .tag.unit { color: var(--primary); border-color: rgba(20, 184, 166, 0.35); background: var(--primary-glow); }
+    .tag.diff { color: var(--gold); border-color: rgba(245, 158, 11, 0.35); background: var(--gold-soft); }
+
+    .flag-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 9px;
+      padding: 5px 11px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .flag-btn.flagged {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .q-text {
+      font-size: clamp(16px, 2.3vw, 19.5px);
+      font-weight: 800;
+      line-height: 1.55;
+      margin: 0 0 18px;
+      color: var(--text);
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: start;
+      background: var(--surface);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      border-radius: 13px;
+      padding: 13px 15px;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 600;
+      line-height: 1.5;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: border-color 0.18s, background 0.18s, transform 0.12s;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--surface-2);
+      transform: translateX(-2px);
+    }
+
+    .option-btn:disabled { cursor: default; }
+
+    .opt-key {
+      min-width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .option-btn.selected {
+      border-color: var(--primary);
+      background: var(--primary-glow);
+    }
+    .option-btn.selected .opt-key {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .option-btn.correct {
+      border-color: var(--ok);
+      background: var(--ok-soft);
+    }
+    .option-btn.correct .opt-key {
+      background: var(--ok);
+      color: #fff;
+      border-color: var(--ok);
+    }
+
+    .option-btn.wrong {
+      border-color: var(--err);
+      background: var(--err-soft);
+    }
+    .option-btn.wrong .opt-key {
+      background: var(--err);
+      color: #fff;
+      border-color: var(--err);
+    }
+
+    .explanation-box {
+      border-radius: 12px;
+      padding: 13px 16px;
+      border-inline-start: 4px solid var(--primary);
+      background: var(--surface-2);
+      font-size: 13.5px;
+      line-height: 1.6;
+      margin-bottom: 16px;
+      animation: fadeUp 0.22s ease;
+    }
+
+    .explanation-box.is-ok { border-inline-start-color: var(--ok); background: var(--ok-soft); }
+    .explanation-box.is-err { border-inline-start-color: var(--err); background: var(--err-soft); }
+
+    .explanation-title {
+      font-weight: 900;
+      margin-bottom: 4px;
+      font-size: 13.5px;
+    }
+
+    .nav-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .kbd-hint {
+      text-align: center;
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    /* Navigator Grid Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 8, 12, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 620px;
+      max-height: 85vh;
+      overflow-y: auto;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .modal-head h3 { margin: 0; font-size: 16px; font-weight: 900; }
+
+    .q-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(46px, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .grid-btn {
+      height: 40px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      position: relative;
+      transition: transform 0.12s, border-color 0.15s;
+    }
+
+    .grid-btn:hover { transform: scale(1.06); border-color: var(--primary); }
+    .grid-btn.current { border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-glow); }
+    .grid-btn.answered { background: var(--primary-glow); border-color: var(--primary); }
+    .grid-btn.correct { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+    .grid-btn.wrong { background: var(--err-soft); border-color: var(--err); color: var(--err); }
+    .grid-btn.flagged::after {
+      content: "";
+      width: 7px;
+      height: 7px;
+      background: var(--gold);
+      border-radius: 50%;
+      position: absolute;
+      top: 4px;
+      inset-inline-end: 4px;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Results Screen */
+    .result-hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      flex-wrap: wrap;
+      padding: 12px 0 22px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+
+    .score-ring {
+      width: 152px;
+      height: 152px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      background: conic-gradient(var(--primary) 0deg, var(--surface-2) 0deg);
+      box-shadow: 0 0 28px var(--primary-glow);
+    }
+
+    .score-ring-inner {
+      width: 124px;
+      height: 124px;
+      border-radius: 50%;
+      background: var(--bg-elev);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .score-ring .pct {
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--primary);
+      line-height: 1.1;
+    }
+
+    .score-ring .sub {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .result-summary { text-align: start; max-width: 420px; }
+    .result-summary h2 { margin: 0 0 6px; font-size: 23px; font-weight: 900; }
+    .result-summary p { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
+
+    .unit-bars {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .unit-bar-row {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 14px;
+    }
+
+    .unit-bar-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .bar-track {
+      height: 9px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.5s ease;
+    }
+
+    .filter-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .review-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-inline-start: 4px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+
+    .review-item.ok { border-inline-start-color: var(--ok); }
+    .review-item.err { border-inline-start-color: var(--err); }
+    .review-item .ri-q { font-weight: 800; font-size: 14.5px; margin-bottom: 8px; }
+    .review-item .ri-ans { font-size: 13px; margin-bottom: 4px; }
+    .review-item .ri-exp { font-size: 12.5px; color: var(--muted); margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--border); }
+
+    footer.app-footer {
+      margin-top: auto;
+      padding-top: 22px;
+      text-align: center;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--text);
+      color: var(--bg);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      z-index: 80;
+      box-shadow: var(--shadow);
+      animation: fadeUp 0.2s ease;
+    }
+
+    .ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+
+    @media (max-width: 600px) {
+      .panel { padding: 18px 14px; }
+      .option-btn { padding: 11px 12px; font-size: 13.8px; }
+      .nav-row { justify-content: center; }
+    }
+  
+    /* ====== Mobile-First Native Polish ====== */
+    button, select, input, label {
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+
+    @media (hover: none) {
+      .option-btn:hover:not(:disabled),
+      .icon-btn:hover,
+      .btn-primary:hover,
+      .btn-secondary:hover,
+      .grid-btn:hover {
+        transform: none;
+      }
+    }
+
+    .option-btn:active:not(:disabled) { transform: scale(0.985); }
+    .btn-primary:active, .btn-secondary:active, .btn-gold:active { transform: scale(0.97); }
+    .mobile-swipe-hint { display: none; text-align: center; font-size: 11.5px; color: var(--muted); margin-top: 8px; }
+
+    @media (max-width: 700px) {
+      .app {
+        padding: 10px 10px calc(88px + env(safe-area-inset-bottom));
+      }
+
+      .topbar {
+        padding: 8px 10px;
+        border-radius: 12px;
+        margin-bottom: 10px;
+        gap: 6px;
+        position: sticky;
+        top: 6px;
+        z-index: 30;
+        backdrop-filter: blur(10px);
+      }
+
+      .brand { font-size: 13.5px; gap: 7px; }
+      .brand-badge { width: 29px; height: 29px; font-size: 13px; border-radius: 8px; }
+      .topbar-actions { gap: 5px; }
+      .icon-btn {
+        padding: 6px 9px;
+        font-size: 11.5px;
+        border-radius: 9px;
+        min-height: 36px;
+      }
+
+      .panel {
+        padding: 16px 13px;
+        border-radius: 14px;
+      }
+
+      .hero { padding: 8px 4px 6px; }
+      .hero h1 { font-size: 22px; margin-bottom: 8px; }
+      .hero p { font-size: 13.2px; margin-bottom: 14px; line-height: 1.6; }
+
+      .stat-row {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        margin-bottom: 14px;
+      }
+      .stat-box { padding: 10px 8px; border-radius: 11px; }
+      .stat-box .num { font-size: 20px; }
+      .stat-box .lbl { font-size: 11.2px; }
+
+      .config-grid { grid-template-columns: 1fr; gap: 10px; margin-bottom: 16px; }
+      .config-card { padding: 13px; border-radius: 12px; }
+      .mode-option { padding: 11px 10px; }
+      .mode-title { font-size: 13px; }
+      .mode-desc { font-size: 11.5px; }
+      select.styled-select { min-height: 44px; font-size: 13px; }
+      #btnStart { width: 100%; min-height: 50px; font-size: 15.5px; }
+
+      /* Compact HUD on mobile */
+      .hud {
+        gap: 6px;
+        margin-bottom: 8px;
+        justify-content: space-between;
+      }
+      .hud-chip {
+        font-size: 11.5px;
+        padding: 4px 9px;
+      }
+      .progress-wrap { height: 7px; margin-bottom: 11px; }
+
+      /* Question Card */
+      .q-meta { margin-bottom: 10px; gap: 6px; }
+      .tag { font-size: 10.8px; padding: 2px 8px; }
+      .flag-btn { font-size: 11.2px; padding: 5px 9px; min-height: 32px; }
+      .q-text {
+        font-size: 15.5px;
+        line-height: 1.62;
+        margin-bottom: 14px;
+      }
+
+      .options-list { gap: 9px; margin-bottom: 12px; }
+      .option-btn {
+        min-height: 52px;
+        padding: 12px 12px;
+        font-size: 14px;
+        line-height: 1.55;
+        gap: 10px;
+        border-radius: 12px;
+        align-items: center;
+      }
+      .opt-key { min-width: 28px; height: 28px; font-size: 12px; }
+
+      .explanation-box {
+        font-size: 13px;
+        padding: 11px 13px;
+        line-height: 1.62;
+        margin-bottom: 10px;
+      }
+
+      /* Docked Sticky Bottom Thumb Bar during exam */
+      .nav-row {
+        position: fixed;
+        inset-inline: 0;
+        bottom: 0;
+        z-index: 35;
+        background: var(--bg-elev);
+        border-top: 1px solid var(--border);
+        box-shadow: 0 -10px 28px rgba(0, 0, 0, 0.28);
+        padding: 10px 10px calc(10px + env(safe-area-inset-bottom));
+        display: grid;
+        grid-template-columns: 1fr auto 1.25fr;
+        gap: 7px;
+        align-items: center;
+      }
+      .nav-row > div { display: contents !important; }
+      .nav-row button {
+        min-height: 44px;
+        padding: 8px 10px;
+        font-size: 13px;
+        border-radius: 11px;
+        white-space: nowrap;
+      }
+      #btnPause { font-size: 11.8px; padding: 8px 9px; }
+      #btnFinishTop { grid-column: 1 / -1; width: 100%; min-height: 40px; order: 4; }
+
+      .kbd-hint { display: none; }
+      .mobile-swipe-hint { display: block; }
+
+      /* Bottom-sheet Navigator Modal on phones */
+      .modal-backdrop {
+        align-items: flex-end;
+        padding: 0;
+      }
+      .modal-card {
+        max-width: 100%;
+        width: 100%;
+        max-height: 82vh;
+        border-radius: 20px 20px 0 0;
+        padding: 16px 14px calc(16px + env(safe-area-inset-bottom));
+      }
+      .q-grid {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 7px;
+      }
+      .grid-btn { height: 44px; font-size: 13.5px; }
+
+      /* Results screen mobile */
+      .result-hero { gap: 16px; padding: 6px 0 16px; text-align: center; }
+      .score-ring { width: 130px; height: 130px; }
+      .score-ring-inner { width: 104px; height: 104px; }
+      .score-ring .pct { font-size: 24px; }
+      .result-summary { text-align: center; }
+      .result-summary h2 { font-size: 19px; }
+      .result-summary > div { justify-content: center; }
+      .result-summary button { flex: 1; min-width: 140px; }
+      .review-item { padding: 12px 13px; }
+      .review-item .ri-q { font-size: 13.8px; line-height: 1.55; }
+      .filter-tabs { gap: 6px; }
+      .tab-btn { font-size: 11.8px; padding: 6px 11px; }
+      #btnDrillWeak { width: 100%; min-height: 42px; }
+    }
+
+  </style>
+</head>
+<body>
+<div class="app">
+
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-badge">م</span>
+      <span>امتحان التحدي — مبادئ التسويق</span>
+    </div>
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" id="btnSound">الصوت: تشغيل</button>
+      <button type="button" class="icon-btn" id="btnTheme">الوضع النهاري</button>
+      <button type="button" class="icon-btn hidden" id="btnGrid">خريطة الأسئلة</button>
+    </div>
+  </header>
+
+  <!-- Start Screen -->
+  <section id="screenStart" class="panel">
+    <div class="hero">
+      <div class="pill">مستوى متقدم وصعب جداً • فخاخ امتحانية</div>
+      <h1>بنك التحدي في مبادئ التسويق</h1>
+      <p>
+        بنك متكامل يضم 150 سؤالاً صعباً ومليئاً بالفخاخ الامتحانية في جميع وحدات مبادئ التسويق، مع تصحيح فوري ذكي، حفظ تلقائي للتقدم، بحث في المراجعة، وتحليل دقيق لأضعف وحدة.
+      </p>
+    </div>
+
+    
+    <div id="resumeBanner" class="hidden" style="background:var(--primary-glow); border:1.5px solid var(--primary); border-radius:14px; padding:14px 16px; margin-bottom:18px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+      <div style="font-size:13.5px; font-weight:700;" id="resumeText">لديك محاولة محفوظة لم تُستكمل بعد.</div>
+      <div style="display:flex; gap:8px;">
+        <button type="button" class="btn-primary" style="padding:8px 16px; font-size:13px;" id="btnResume">استكمال المحاولة</button>
+        <button type="button" class="btn-secondary" style="padding:8px 14px; font-size:13px;" id="btnClearSaved">بدء جديد</button>
+      </div>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-box"><div class="num">150</div><div class="lbl">سؤالاً صعباً</div></div>
+      <div class="stat-box"><div class="num">5</div><div class="lbl">وحدات مغطاة</div></div>
+      <div class="stat-box"><div class="num">90</div><div class="lbl">دقيقة (للكامل)</div></div>
+      <div class="stat-box"><div class="num">100%</div><div class="lbl">مع التفسير والتصحيح</div></div>
+    </div>
+
+    <div class="config-grid">
+      <div class="config-card">
+        <h3>اختر نظام الاختبار</h3>
+        <label class="mode-option active" id="modeTrainingLabel">
+          <input type="radio" name="examMode" value="training" checked>
+          <span>
+            <span class="mode-title">التصحيح الفوري الذكي (موصى به)</span>
+            <span class="mode-desc">يظهر التصحيح والشرح التفصيلي فوراً بعد كل سؤال.</span>
+          </span>
+        </label>
+        <label class="mode-option" id="modeExamLabel">
+          <input type="radio" name="examMode" value="exam">
+          <span>
+            <span class="mode-title">محاكاة الامتحان الحقيقي</span>
+            <span class="mode-desc">بدون كشف الإجابات حتى تسليم الامتحان بمؤقت يتكيف تلقائياً (حتى 90 دقيقة).</span>
+          </span>
+        </label>
+      </div>
+
+      <div class="config-card">
+        <h3>تخصيص الأسئلة</h3>
+        <select id="unitSelect" class="styled-select" aria-label="اختر الوحدة">
+          <option value="ALL">جميع الوحدات (150 سؤالاً)</option>
+          <option value="الوحدة الأولى">الوحدة الأولى: أساسيات التسويق والمنتجات (32 سؤالاً)</option>
+          <option value="الوحدة الثانية">الوحدة الثانية: الإدارة والتخطيط وسلوك المستهلك (28 سؤالاً)</option>
+          <option value="الوحدة الثالثة">الوحدة الثالثة: التوزيع والوسطاء والتكامل (28 سؤالاً)</option>
+          <option value="الوحدة الرابعة">الوحدة الرابعة: التسويق بالضجة والكلمة والفيروسي (22 سؤالاً)</option>
+          <option value="الوحدة الخامسة">الوحدة الخامسة: الواقع الرقمي والتدفق واليقظة (40 سؤالاً)</option>
+        </select>
+        <select id="countSelect" class="styled-select" aria-label="عدد الأسئلة">
+          <option value="150" selected>العدد: كامل المجموعة المختارة (حتى 150)</option>
+          <option value="100">تحدي المئة (100 سؤال)</option>
+          <option value="50">امتحان متوسط (50 سؤالاً)</option>
+          <option value="25">مراجعة سريعة (25 سؤالاً)</option>
+        </select>
+        <label class="toggle-row">
+          <span>ترتيب عشوائي للأسئلة</span>
+          <input type="checkbox" id="chkShuffleQ">
+        </label>
+        <label class="toggle-row">
+          <span>ترتيب عشوائي للاختيارات</span>
+          <input type="checkbox" id="chkShuffleO">
+        </label>
+      </div>
+    </div>
+
+    <div style="text-align: center;">
+      <button type="button" class="btn-primary" id="btnStart">ابدأ التحدي الآن</button>
+    </div>
+  </section>
+
+  <!-- Exam Screen -->
+  <section id="screenExam" class="hidden">
+    <div class="hud">
+      <div class="hud-chip" id="hudProgress">سؤال 1 من 50</div>
+      <div class="hud-chip" id="hudAnswered">تمت الإجابة: 0</div>
+      <div class="hud-chip streak hidden" id="hudStreak">سلسلة: 0</div>
+      <div class="hud-chip timer" id="hudTimer">45:00</div>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <div class="panel" id="questionCard">
+      <div class="q-meta">
+        <div class="q-tags">
+          <span class="tag unit" id="qUnit">الوحدة</span>
+          <span class="tag diff" id="qType">اختيار من متعدد</span>
+          <span class="tag" id="qDiff">صعب جداً</span>
+        </div>
+        <button type="button" class="flag-btn" id="btnFlag">تعليم للمراجعة</button>
+      </div>
+
+      <h2 class="q-text" id="qText"></h2>
+      <div class="options-list" id="optionsList"></div>
+      <div class="explanation-box hidden" id="expBox"></div>
+
+      <div class="nav-row">
+        <button type="button" class="btn-secondary" id="btnPrev">السابق</button>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="btn-secondary" id="btnPause">إيقاف مؤقت</button>
+          <button type="button" class="btn-gold hidden" id="btnFinishTop">تسليم الامتحان</button>
+          <button type="button" class="btn-primary" id="btnNext">التالي</button>
+        </div>
+      </div>
+
+      <div class="kbd-hint">اختصارات لوحة المفاتيح: الأرقام 1–4 للاختيار • الأسهم ← → للتنقل • F للتعليم • G لخريطة الأسئلة</div>
+      <div class="mobile-swipe-hint">اسحب يميناً أو يساراً على البطاقة للتنقل السريع بين الأسئلة</div>
+    </div>
+  </section>
+
+  <!-- Results Screen -->
+  <section id="screenResult" class="panel hidden">
+    <div class="result-hero">
+      <div class="score-ring" id="scoreRing">
+        <div class="score-ring-inner">
+          <span class="pct" id="resPct">0%</span>
+          <span class="sub" id="resScore">0 / 50</span>
+        </div>
+      </div>
+      <div class="result-summary">
+        <h2 id="resTitle">نتيجتك النهائية</h2>
+        <p id="resMsg"></p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button type="button" class="btn-gold hidden" id="btnRetryWrong">إعادة الأخطاء فقط</button>
+          <button type="button" class="btn-primary" id="btnRestart">امتحان جديد</button>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="margin:0 0 10px; font-size:15.5px; font-weight:900;">تحليل الأداء حسب الوحدات</h3>
+    <div class="unit-bars" id="unitBars"></div>
+
+    
+    <div id="weakUnitBanner" class="hidden" style="background:var(--gold-soft); border:1.5px solid var(--gold); border-radius:13px; padding:13px 16px; margin-bottom:18px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+      <div id="weakUnitText" style="font-size:13.5px; font-weight:700;"></div>
+      <button type="button" class="btn-gold" id="btnDrillWeak">تدرّب على هذه الوحدة الآن</button>
+    </div>
+    <h3 style="margin:18px 0 10px; font-size:15.5px; font-weight:900;">مراجعة الأسئلة والإجابات</h3>
+    <input type="search" id="reviewSearch" placeholder="ابحث داخل الأسئلة أو التفسيرات (مثال: الحصة السوقية، الواقع المعزز...)" style="width:100%; padding:10px 14px; border-radius:11px; border:1.5px solid var(--border); background:var(--surface); color:var(--text); font-family:inherit; font-size:13.5px; margin-bottom:12px;">
+
+    <div class="filter-tabs" id="reviewTabs">
+      <button type="button" class="tab-btn active" data-filter="all">الكل</button>
+      <button type="button" class="tab-btn" data-filter="wrong">الأخطاء فقط</button>
+      <button type="button" class="tab-btn" data-filter="flagged">المعلمة للمراجعة</button>
+      <button type="button" class="tab-btn" data-filter="unanswered">غير المجابة</button>
+    </div>
+    <div id="reviewList"></div>
+  </section>
+
+  <footer class="app-footer">Yehia</footer>
+</div>
+
+<!-- Navigator Modal -->
+<div class="modal-backdrop hidden" id="navModal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3>خريطة الأسئلة</h3>
+      <button type="button" class="icon-btn" id="btnCloseModal">إغلاق</button>
+    </div>
+    <div class="q-grid" id="qGrid"></div>
+    <div class="legend">
+      <span>• الأزرق: تمت الإجابة</span>
+      <span>• الأخضر: صحيح</span>
+      <span>• الأحمر: خطأ</span>
+      <span>• النقطة الذهبية: معلّم للمراجعة</span>
+    </div>
+    <div style="margin-top:16px; display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+      <button type="button" class="btn-secondary" id="btnQuitExam">العودة للرئيسية</button>
+      <button type="button" class="btn-gold" id="btnFinishModal">تسليم وإنهاء الامتحان</button>
+    </div>
+  </div>
+</div>
+
+<!-- Confirm Finish Modal -->
+<div class="modal-backdrop hidden" id="confirmModal">
+  <div class="modal-card" style="max-width:420px; text-align:center;">
+    <h3 style="margin:0 0 10px;">تأكيد تسليم الامتحان</h3>
+    <p id="confirmText" style="color:var(--muted); font-size:14px; margin:0 0 18px;"></p>
+    <div style="display:flex; justify-content:center; gap:10px;">
+      <button type="button" class="btn-secondary" id="btnCancelFinish">متابعة الحل</button>
+      <button type="button" class="btn-gold" id="btnDoFinish">نعم، سلّم الآن</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const QUESTIONS = [
+  {
+    "id": 1,
+    "unit": "الوحدة الأولى",
+    "type": "تحليلي",
+    "diff": "فخ مركب",
+    "q": "اشترى أب عبوة لبن أطفال لابنه الرضيع بعدما أدرك حاجة الطفل للغذاء وتوفر لديه المبلغ الكافي. أيُّ تحليل يطابق المفاهيم التسويقية بدقة؟",
+    "options": [
+      "الأب هو المستهلك والطفل هو العميل، وقد تحولت الرغبة إلى حاجة بوجود المال.",
+      "الطفل هو المستهلك والأب هو من دفع الثمن، والقدرة الشرائية حوّلت الرغبة إلى طلب.",
+      "التسويق هنا خلق الحاجة للغذاء لدى الطفل وأشبعها بالمنفعة الزمانية.",
+      "العلاقة هنا عملية بيع فقط تنتهي بمجرد الدفع وتُقاس بالحصة الإنتاجية للشركة."
+    ],
+    "answer": 1,
+    "exp": "المستهلك ليس بالضرورة من يدفع الثمن (الطفل يستهلك والأب يدفع). كما أن التسويق لا يخلق الحاجات، وعندما تُدعم الرغبة بالقوة الشرائية تتحول إلى «طلب» وليس إلى حاجة."
+  },
+  {
+    "id": 2,
+    "unit": "الوحدة الأولى",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب",
+    "q": "تتحقق المنفعة الحيازية عندما يترجم قسم الإنتاج رغبة المستهلك في شكل محدد للسلعة، بينما تتحقق المنفعة الزمانية بنقل السلعة إلى الأماكن التي يحتاجها العملاء.",
+    "options": [
+      "العبارة صحيحة بالكامل.",
+      "الشق الأول صحيح فقط والثاني خطأ.",
+      "الشق الثاني صحيح فقط والأول خطأ.",
+      "العبارة خطأ بالكامل."
+    ],
+    "answer": 3,
+    "exp": "العبارتان خطأ: ترجمة الرغبة في شكل المنتج عبر الإنتاج هي «المنفعة الشكلية»، ونقل السلعة للأماكن هو «المنفعة المكانية»، أما الحيازية فهي انتقال الملكية، والزمانية فهي التوفير في الوقت المناسب."
+  },
+  {
+    "id": 3,
+    "unit": "الوحدة الأولى",
+    "type": "تحليلي",
+    "diff": "صعب جداً",
+    "q": "باعت شركة 200 ألف وحدة من منتج ما في عام أنتجت فيه 250 ألف وحدة، بينما بلغ إجمالي مبيعات جميع الشركات المنافسة لنفس المنتج مليون وحدة. ما الحصة السوقية للشركة؟",
+    "options": [
+      "80% لأنها نسبة المبيعات إلى الإنتاج.",
+      "20% لأنها نسبة مبيعات الشركة إلى إجمالي مبيعات المنافسين في السوق.",
+      "25% لأنها نسبة الإنتاج إلى المبيعات الكلية.",
+      "لا يمكن حسابها لأن السوق يقتصر على المكان المادي فقط."
+    ],
+    "answer": 1,
+    "exp": "الحصة السوقية = مبيعات الشركة ÷ إجمالي مبيعات السوق (200,000 ÷ 1,000,000 = 20%)، وليست نسبة المبيعات إلى إنتاج الشركة (80% فخ مشهور في المراجعة)."
+  },
+  {
+    "id": 4,
+    "unit": "الوحدة الأولى",
+    "type": "اختيار دقيق",
+    "diff": "فخ مركب",
+    "q": "شركة سيارات تطرح موديلاً جديداً بالكامل، فإذا نظرنا إليه بدقة وفق تصنيف المنتجات الجديدة:",
+    "options": [
+      "يُعد جديداً بالنسبة للشركة فقط ولا يُعد جديداً بالنسبة للسوق أو العملاء.",
+      "يُعد من المنتجات الحديثة والجديدة بالنسبة للسوق وبالنسبة للعملاء.",
+      "لا يُعد منتجاً جديداً لأنه ليس اختراعاً حقيقياً غير مسبوق.",
+      "تتطابق فيه جميع خصائص مستويات المنتج دون أي اختلاف جوهري."
+    ],
+    "answer": 1,
+    "exp": "الموديلات الحديثة من السيارات تُعد من المنتجات الحديثة والجديدة بالنسبة للسوق وبالنسبة للعملاء، كما أن البدائل والمنتجات المقلدة يمكن أن تعد منتجات جديدة للعميل."
+  },
+  {
+    "id": 5,
+    "unit": "الوحدة الأولى",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "إذا اشترى عميل جهازاً كهربائياً وحصل معه على «علامة تجارية موثوقة + ضمان سنتين + تسهيلات ائتمانية»، فإن هذه العناصر تتوزع بين مستويات المنتج كالتالي:",
+    "options": [
+      "العلامة والضمان والتسهيلات جميعها في المنتج الحقيقي.",
+      "العلامة في المنتج الأساسي، والضمان والتسهيلات في المنتج الحقيقي.",
+      "العلامة في المنتج الحقيقي، والضمان والتسهيلات الائتمانية في المنتج المكمل (المدعم).",
+      "الضمان في المنتج الأساسي لأن المنفعة الأساسية تختلف بين العملاء."
+    ],
+    "answer": 2,
+    "exp": "الجودة والعلامة والتغليف تمثل «المنتج الحقيقي»، بينما الضمان والصيانة والتسهيلات الائتمانية تمثل «المنتج المكمل/المدعم». والمنفعة الرئيسية (المنتج الأساسي) لا يختلف حولها العملاء."
+  },
+  {
+    "id": 6,
+    "unit": "الوحدة الأولى",
+    "type": "تحليلي",
+    "diff": "صعب جداً",
+    "q": "أيُّ جملة تجمع «خطأين» في تصنيف السلع الاستهلاكية والصناعية؟",
+    "options": [
+      "السلع الميسرة يتكرر شراؤها بمعدل كبير، والمواد الخام تُباع في أسواق مركزية منظمة.",
+      "سلع التسوق يتكرر شراؤها بمعدل كبير وأسعارها مرتفعة، والسعر هو العامل الحاسم في شراء الآلات الرأسمالية.",
+      "وثيقة التأمين على الحياة من السلع التي لا يُفكر في شرائها، والسلع الخاصة يُبذل فيها جهد خاص.",
+      "القطن والنحاس من المواد الخام الصناعية، والسلع الصناعية لا تُشترى للاستهلاك الشخصي."
+    ],
+    "answer": 1,
+    "exp": "الخطأ الأول: السلع التي يتكرر شراؤها بمعدل كبير هي «الميسرة» وليس التسوق (وأسعار الميسرة منخفضة نسبياً). الخطأ الثاني: السعر ليس العامل الحاسم في شراء الآلات الرأسمالية."
+  },
+  {
+    "id": 7,
+    "unit": "الوحدة الأولى",
+    "type": "استراتيجي",
+    "diff": "صعب",
+    "q": "في مرحلة «الارتداد/الانحدار» من دورة حياة المنتج، ما الشرط المالي الأدنى الواجب تغطيته؟ وفي المقابل، ما سمة «استراتيجية الانتشار الواسع»؟",
+    "options": [
+      "في الارتداد يجب تغطية التكاليف الثابتة فقط، والانتشار الواسع بسعر منخفض وترويج محدود.",
+      "في الارتداد يجب تغطية التكاليف المتغيرة فقط، والانتشار الواسع بسعر مرتفع وعمليات ترويج مكثفة.",
+      "دورة حياة المنتج تتكون من ثلاث مراحل فقط وتبدأ المبيعات في التقديم من الصفر.",
+      "في مرحلة النضج تتراجع المبيعات فوراً، واستراتيجية الانكماش تتضمن سعراً مرتفعاً وترويجاً مكثفاً."
+    ],
+    "answer": 1,
+    "exp": "دورة الحياة 4 مراحل (التقديم، النمو، النضج، الارتداد). في الارتداد يجب تغطية التكاليف المتغيرة فقط. والانتشار الواسع يتميز بسعر مرتفع وترويج مكثف."
+  },
+  {
+    "id": 8,
+    "unit": "الوحدة الأولى",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "شركة تواجه طلباً موسمياً يتذبذب بشدة بين انخفاض حاد وارتفاع مفاجئ، بينما تواجه شركة أخرى طلباً ضاراً أو زائداً ترغب في خفضه مؤقتاً أو دائماً. الترتيب الصحيح لنوع التسويق هو:",
+    "options": [
+      "الأولى: التسويق العكسي — الثانية: التسويق التحفيزي.",
+      "الأولى: التسويق التحفيزي — الثانية: التسويق المجتمعي.",
+      "الأولى: التسويق المتزامن — الثانية: التسويق العكسي.",
+      "الأولى: التسويق المجتمعي — الثانية: التسويق المتزامن."
+    ],
+    "answer": 2,
+    "exp": "الطلب الموسمي المتذبذب يعالجه «التسويق المتزامن»، أما خفض الطلب بشكل مؤقت أو دائم فهو مفهوم «التسويق العكسي» (بعكس التحفيزي الذي يزيد الطلب)."
+  },
+  {
+    "id": 9,
+    "unit": "الوحدة الأولى",
+    "type": "اختيار دقيق",
+    "diff": "فخ مركب",
+    "q": "أيُّ عبارة تُعد دقيقة تماماً عند التمييز بين المزيج التسويقي للسلع والمزيج التسويقي للخدمات؟",
+    "options": [
+      "مكوّن الأفراد الذين يقدمون الخدمة يُعد إضافة لعناصر المزيج التسويقي في مجال السلع.",
+      "الضمان والدليل المادي كلاهما من عناصر المزيج الرباعي للسلع.",
+      "الأفراد والعمليات والدليل المادي من العناصر الإضافية في المزيج التسويقي السباعي للخدمات.",
+      "يتحكم مدير التسويق في الترويج والسعر فقط دون المنتج والتوزيع."
+    ],
+    "answer": 2,
+    "exp": "المزيج السباعي للخدمات يضيف إلى الـ 4Ps ثلاثة عناصر هي: الأفراد، العمليات، والدليل المادي — ولذلك فإن الأفراد إضافة في مجال الخدمات وليس السلع."
+  },
+  {
+    "id": 10,
+    "unit": "الوحدة الأولى",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "في المقارنة الجوهرية بين البيع (Selling) والتسويق (Marketing)، أيُّ بديل يعكس الفرق بدقة؟",
+    "options": [
+      "مشكلة البيع خارجية وتبدأ قبل الإنتاج، ومشكلة التسويق داخلية وتبدأ بعد الإنتاج.",
+      "البيع يركز على حاجات العملاء طويل الأجل، والتسويق يركز على حجم المبيعات قصير الأجل.",
+      "البيع مشكلة داخلية تبدأ بعد الإنتاج وتركز على حجم المبيعات، والتسويق مشكلة خارجية تبدأ قبل الإنتاج وتركز على الربح عبر الرضا.",
+      "التسويق جزء من البيع لأنه يعتمد على أبحاث السوق والحملات الدعائية فقط."
+    ],
+    "answer": 2,
+    "exp": "البيع داخلي (تصريف ما أُنتج) يبدأ بعد الإنتاج ويركز على حجم المبيعات قصير الأجل. التسويق خارجي (اكتشاف حاجات العملاء) يبدأ قبل الإنتاج ويركز على الربح والولاء."
+  },
+  {
+    "id": 11,
+    "unit": "الوحدة الأولى",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "وفق المفهوم الحديث لـ«التسويق المجتمعي»، فإن المنظمة تركز عند اتخاذ قراراتها التسويقية على:",
+    "options": [
+      "مصلحة المنظمة وأرباحها الفورية فقط.",
+      "مصلحة المنظمة والعملاء فقط دون اعتبار للمجتمع.",
+      "مصلحة المنظمة والعملاء والمجتمع معاً.",
+      "المنظمات غير الهادفة للربح وحدها."
+    ],
+    "answer": 2,
+    "exp": "الفخ المتكرر في الصح والخطأ: القول إن التسويق المجتمعي يركز على المنظمة والعملاء فقط. الصحيح أنه يركز على مصالح الثلاثة معاً: المنظمة والعملاء والمجتمع."
+  },
+  {
+    "id": 12,
+    "unit": "الوحدة الأولى",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيٌّ مما يلي يُعد وصفاً صحيحاً لتصنيف «المنتجات» وفق المفهوم الموسع وما يتعلق بتكاليف المنتجات الجديدة؟",
+    "options": [
+      "المفهوم الموسع للمنتج يستبعد الأفراد والأفكار، وارتفاع تكلفة المنتج الجديد سبب لنجاحه.",
+      "ارتفاع تكلفة المنتجات الجديدة يُعد أحد أسباب فشلها في السوق، والمفهوم الموسع يشمل الأفكار والأفراد.",
+      "المجلات تُعد من سلع الطوارئ وفق أسئلة المراجعة، وتقديم عينات مجانية يُعد إعلاناً.",
+      "الإعلان التقليدي يمثل الاتصال المباشر بين مندوب المبيعات والمشتري."
+    ],
+    "answer": 1,
+    "exp": "ارتفاع تكلفة المنتجات الجديدة سبب لفشلها وليس لنجاحها، والمفهوم الموسع للمنتج يشمل الأفكار والأفراد. (تقديم عينات مجانية = تنشيط مبيعات، الاتصال المباشر = بيع شخصي)."
+  },
+  {
+    "id": 13,
+    "unit": "الوحدة الثانية",
+    "type": "تحليلي",
+    "diff": "فخ مركب",
+    "q": "باعت الدولة حقوق إدارة مصنع عام لمجموعة أجنبية مع بقاء ملكية المصنع تابعة للقطاع العام. هذا النموذج يُصنَّف ضمن:",
+    "options": [
+      "التكتلات الاقتصادية لأن أكثر من دولة دخلت في الصناعة.",
+      "خصخصة الملكية لأن القطاع الخاص يدير النشاط.",
+      "خصخصة الإدارة لأن الملكية بقيت كما هي والإدارة أصبحت لجهة أجنبية/خاصة.",
+      "المنهج الإداري الجامد دون الاستفادة من المدارس الإدارية."
+    ],
+    "answer": 2,
+    "exp": "الخصخصة نوعان: خصخصة الملكية (تحويل الملكية للخاص)، وخصخصة الإدارة (تبقى الملكية كما هي ولكن المسؤولين عن الإدارة أشخاص أجانب/خاص)."
+  },
+  {
+    "id": 14,
+    "unit": "الوحدة الثانية",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب",
+    "q": "في المفهوم الحديث للتسويق، تُوضع «المنشأة» في قمة الأولويات باعتبارها نقطة البداية والنهاية، ويُعد «ما يؤديه المنتج بنفسه» وظيفة تسويقية بينما ما تقدمه المنشآت المتخصصة لا يُعد كذلك.",
+    "options": [
+      "العبارة صحيحة بالكامل.",
+      "الشق الأول صحيح والثاني خطأ.",
+      "الشق الأول خطأ والثاني صحيح.",
+      "العبارة خطأ بالكامل."
+    ],
+    "answer": 3,
+    "exp": "العبارتان خطأ: في المفهوم الحديث يوضع «العميل» (وليس المنشأة) في قمة الأولويات. كما أن الاثنين (ما يؤديه المنتج وما تقدمه المنشآت المتخصصة) يُعدّان وظائف تسويقية."
+  },
+  {
+    "id": 15,
+    "unit": "الوحدة الثانية",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب جداً",
+    "q": "وفق التقسيم الشائع للوظائف التسويقية (المبادلة – الانتقال المادي – الوظائف المساعدة)، أيُّ مجموعة تضم وظائف «انتقال الملكية» فقط باستثناء وظيفة غريبة عنها؟",
+    "options": [
+      "اللف والحزم – التفاوض – إثارة الطلب – الحصول على بائعين ومشترين.",
+      "النقل – التخزين – التدرج – التجميع.",
+      "تخطيط السياسة – التمويل – تحمل المخاطر – التوجيه.",
+      "البيع – الشراء – التبادل التجاري."
+    ],
+    "answer": 0,
+    "exp": "الوظائف الخاصة بانتقال الملكية تشمل التفاوض وإثارة الطلب والحصول على بائعين ومشترين ونقل الملكية، أما «اللف والحزم» فمن وظائف الانتقال المادي (هذا سؤال الاختياري 13)."
+  },
+  {
+    "id": 16,
+    "unit": "الوحدة الثانية",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "في التقسيم الثلاثي الشائع للوظائف التسويقية، أيٌّ مما يلي يقع ضمن المجموعة الثالثة (الوظائف المساعدة/المتعلقة بالوظائف)؟",
+    "options": [
+      "البيع.",
+      "الشراء.",
+      "التخزين.",
+      "تحمل المخاطر وتوفير المعلومات التسويقية والتمويل."
+    ],
+    "answer": 3,
+    "exp": "البيع والشراء = المبادلة (المجموعة 1)، النقل والتخزين = الانتقال المادي (المجموعة 2)، بينما التخطيط والتنظيم والتمويل وتوفير المعلومات وتحمل المخاطر = الوظائف المساعدة (المجموعة 3)."
+  },
+  {
+    "id": 17,
+    "unit": "الوحدة الثانية",
+    "type": "تمييز مفاهيم",
+    "diff": "فخ مركب",
+    "q": "أيُّ بديل يطابق بدقة تعريف «السياسات» و«الإجراءات» و«السلطة» و«المسؤولية»؟",
+    "options": [
+      "السياسات خطوات تفصيلية، والسلطة مجموعة من الواجبات.",
+      "الإجراءات قواعد مرشدة، والمسؤولية حق إصدار الأوامر.",
+      "السياسات قواعد مرشدة للتنفيذ، والإجراءات خطوات تفصيلية؛ والسلطة حق إصدار الأوامر ويجب أن تتكافأ مع المسؤولية.",
+      "يجب أن تكون المسؤولية أكبر من السلطة لضمان كفاءة الرقابة."
+    ],
+    "answer": 2,
+    "exp": "السياسات = قواعد مرشدة للتنفيذ. الإجراءات = خطوات تفصيلية. السلطة = حق إصدار الأوامر. المسؤولية = الواجبات. والعلاقة السليمة هي «التكافؤ» بين السلطة والمسؤولية."
+  },
+  {
+    "id": 18,
+    "unit": "الوحدة الثانية",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "قسمت شركة غزل ونسيج إدارة التسويق لديها إلى «قسم الصباغة» و«قسم الألياف» بحيث يمثل كل قسم مرحلة من العملية الإنتاجية. كما تقيس الإدارة مخرجات النشاط التسويقي مقارنة بالمدخلات. التصنيفان هما:",
+    "options": [
+      "تقسيم على أساس السلع + الرقابة على الخطة السنوية.",
+      "تقسيم على أساس العمليات + الرقابة على الفعالية.",
+      "تقسيم جغرافي + الرقابة على الأرباح.",
+      "تقسيم على أساس الوظائف + التنسيق الرأسي."
+    ],
+    "answer": 1,
+    "exp": "تمثيل كل قسم لمرحلة من العملية الإنتاجية = تقسيم على أساس «العمليات». وقياس المخرجات مقارنة بالمدخلات = «الرقابة على الفعالية»."
+  },
+  {
+    "id": 19,
+    "unit": "الوحدة الثانية",
+    "type": "اختيار دقيق",
+    "diff": "صعب جداً",
+    "q": "أيُّ عبارة تُعد «خطأً» صريحاً بخصوص التخطيط والرقابة والتنسيق التسويقي؟",
+    "options": [
+      "التنسيق بين إدارة التسويق والإنتاج والتمويل والأفراد يُصنف ضمن التنسيق الأفقي الداخلي.",
+      "الخطط العامة تُوضع على مستوى المشروع ككل، والتشغيلية على مستوى كل إدارة على حدة.",
+      "معدل دوران العمالة وكفاءة العاملين من الفروض التي تسيطر عليها إدارة التسويق بالكامل.",
+      "قبل اختيار الخطة المقترحة يجب التأكد من قبول الإدارة العليا وقابليتها للتنفيذ ومرونتها."
+    ],
+    "answer": 2,
+    "exp": "معدل دوران العمالة وكفاءة العاملين لا تسيطر عليهما إدارة التسويق بالكامل وحدها (فهما من الفروض التي تتأثر بعوامل المنظمة ككل)."
+  },
+  {
+    "id": 20,
+    "unit": "الوحدة الثانية",
+    "type": "ترتيب وتسلسل",
+    "diff": "صعب",
+    "q": "عند التخطيط للنشاط التسويقي، أيٌّ مما يلي يُعد من «العناصر الأساسية» للخطة التسويقية؟ وما «الخطوة الخامسة» من خطوات التخطيط؟",
+    "options": [
+      "تفويض السلطات عنصر أساسي، والخطوة الخامسة هي تحديد البدائل.",
+      "تحديد الأهداف ووضع الموازنات عناصر أساسية، والخطوة الخامسة هي اختيار الخطة التسويقية المقترحة.",
+      "التخطيط هو الوظيفة التي يقوم فيها المدير بتوجيه المرؤوسين لتنفيذ الأعمال.",
+      "المعايير الرقابية يجب أن تكون معلومة للإدارة العليا وحدها دون المرؤوسين."
+    ],
+    "answer": 1,
+    "exp": "تفويض السلطات ليس من العناصر الأساسية للخطة التسويقية. وخطوات التخطيط: (1) تحديد الأهداف، (2) وضع الفروض، (3) تحديد البدائل، (4) تقييم البدائل، (5) اختيار الخطة المقترحة، (6) تقسيمها لخطط فرعية."
+  },
+  {
+    "id": 21,
+    "unit": "الوحدة الثانية",
+    "type": "تحليلي",
+    "diff": "فخ مركب",
+    "q": "قررت مستهلكة شراء جهاز بعد أن قارنت بين العلامات التجارية وسألت جيرانها ورأت إعلاناً، ثم تراجعت فجأة عن الشراء الفعلي قبل الدفع. ما التفسير الأدق وفق مراحل القرار الشرائي؟",
+    "options": [
+      "الجيران مصدر تجاري والإعلان مصدر شخصي، والتراجع مستحيل بعد مرحلة تقييم البدائل.",
+      "قد لا تتحول نية الشراء إلى شراء فعلي بسبب اتجاهات الآخرين أو أحداث غير متوقعة كفقدان الدخل.",
+      "سلوك ما بعد الشراء يحدث قبل قرار الشراء لتحديد درجة الرضا.",
+      "الاستخدام والفحص المباشر للمنتج يُصنفان ضمن المصادر العامة."
+    ],
+    "answer": 1,
+    "exp": "نية الشراء قد تتوقف قبل الشراء الفعلي بسبب اتجاهات الآخرين (مثل تأثير الزوج) أو أحداث غير متوقعة (مثل فقدان الدخل). كما أن الجيران مصدر «شخصي»، والإعلان «تجاري»، والفحص «خبرة»."
+  },
+  {
+    "id": 22,
+    "unit": "الوحدة الثالثة",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "مصنع ينتج سلعة متجانسة بكميات كبيرة، وآخر ينتج ألباناً وخضراً سريعة التلف، وثالث يبيع أجهزة منزلية كالغسالات والمراوح. أفضل ترتيب لقنوات التوزيع هو:",
+    "options": [
+      "الألبان ← أطول قناة (4 وسطاء) | الأجهزة ← مباشر | المتجانسة ← وكيل ثم جملة.",
+      "المتجانسة ← منتج → تاجر تجزئة → عميل | الألبان ← توزيع مباشر (منتج → مستهلك) | الأجهزة ← منتج → وسيط وكيل → تاجر تجزئة → مستهلك.",
+      "الجميع يُفضّل له التوزيع غير المباشر لأن الوسطاء يخفضون الأسعار دائماً.",
+      "الأجهزة المنزلية ← بيع آلي | الألبان ← بيع بالمزاد."
+    ],
+    "answer": 1,
+    "exp": "السلع سريعة التلف = توزيع مباشر (منتج → مستهلك). السلع المتجانسة الكبيرة (وفق س71) = منتج → تاجر تجزئة → عميل. الأجهزة المنزلية (ثلاجات، غسالات، مراوح) = منتج → وسيط وكيل → تاجر تجزئة → مستهلك."
+  },
+  {
+    "id": 23,
+    "unit": "الوحدة الثالثة",
+    "type": "اختيار دقيق",
+    "diff": "فخ مركب",
+    "q": "تريد شركة توزيع سلعة «شديدة التعقيد الفني» وأخرى «مرتفعة السعر جداً»، وثالثة ينتجها «منتج محدود الإمكانيات». أيُّ قاعدة توزيع صحيحة بالكامل؟",
+    "options": [
+      "المعقدة فنياً ← غير مباشر | مرتفعة السعر ← كثير الوسطاء | محدود الإمكانيات ← مباشر.",
+      "المعقدة فنياً ← لا يُفضل لها غير المباشر | مرتفعة السعر ← منفذ لا تكثر فيه الوسطاء ولا تزيد تكلفته | محدود الإمكانيات ← غير مباشر.",
+      "ارتفاع السعر لا يؤثر إطلاقاً في اختيار منافذ التوزيع.",
+      "المتاجر المتخصصة يجب أن تكون كبيرة الحجم دائماً."
+    ],
+    "answer": 1,
+    "exp": "في المراجعة: لا يُفضل التوزيع غير المباشر للمعقدة فنياً، وارتفاع السعر يفرض عدم إطالة المنفذ وزيادة تكاليف الوسطاء، بينما المنتج محدود الإمكانيات يلجأ للتوزيع غير المباشر."
+  },
+  {
+    "id": 24,
+    "unit": "الوحدة الثالثة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "تنتقل ملكية السلعة من المنتجين إليهم ويدفعون ثمنها ويتحملون الربح والخسارة. هؤلاء هم:",
+    "options": [
+      "الوكلاء والسماسرة فقط.",
+      "الوسطاء التجار.",
+      "وكلاء الإنتاج غير المتنافسين.",
+      "شركات البيع بالمزاد."
+    ],
+    "answer": 1,
+    "exp": "«الوسطاء التجار» تنتقل إليهم الملكية ويدفعون الثمن ويبيعون لحسابهم (ربح أو خسارة). أما «الوسطاء الوكلاء» (كالسماسرة) فيبيعون لحساب المنتج مقابل عمولة ولا تنتقل إليهم الملكية."
+  },
+  {
+    "id": 25,
+    "unit": "الوحدة الثالثة",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب جداً",
+    "q": "يمثل «وكيل المنتج» عدداً من المنتجين المتنافسين، بينما تتمثل وظيفة «السمسار» في تخزين السلع، وتتعامل «تجارة التجزئة» مع المشتري الصناعي.",
+    "options": [
+      "العبارة صحيحة بالكامل.",
+      "فقط جزء السمسار صحيح.",
+      "فقط جزء تجارة التجزئة صحيح.",
+      "العبارة خطأ بالكامل."
+    ],
+    "answer": 3,
+    "exp": "الثلاثة خطأ: وكيل المنتج يمثل منتجين «غير متنافسين». السمسار وظيفته «التوصيل بين البائع والمشتري» لا التخزين. تجارة التجزئة تتعامل مع «المستهلك النهائي» وليس المشتري الصناعي."
+  },
+  {
+    "id": 26,
+    "unit": "الوحدة الثالثة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "ما الميزة التي تميز «متاجر السلسلة» عن «بيوت الخصم»، وما الاستخدام الأشهر لـ«البيع الآلي»؟",
+    "options": [
+      "متاجر السلسلة: ملاك مستقلون | بيوت الخصم: البيع بالآجل | البيع الآلي: الأثاث.",
+      "متاجر السلسلة: إدارة مركزية تشرف على الفروع | بيوت الخصم: الأسعار المنخفضة والبيع بالنقد | البيع الآلي: الحلوى والوجبات الجاهزة.",
+      "متاجر السلسلة: بيع بالمزاد العلني | بيوت الخصم: أسعار مرتفعة وتقسيط | البيع الآلي: السيارات.",
+      "جميعها لا تُعد من أشكال متاجر التجزئة."
+    ],
+    "answer": 1,
+    "exp": "متاجر السلسلة = إدارة مركزية تشرف على الفروع. بيوت الخصم = أسعار منخفضة والبيع بالنقد. البيع الآلي = الحلوى والوجبات الجاهزة."
+  },
+  {
+    "id": 27,
+    "unit": "الوحدة الثالثة",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "المشروع المتكامل يقوم بـ(....) العمليات، وهو ما يؤدي إلى (....) تكاليف التخزين والنقل، ولكن من أبرز مشكلاته (....):",
+    "options": [
+      "فصل – زيادة – تلف المنتجات.",
+      "دمج – تقليل – عدم المرونة.",
+      "دمج – زيادة – قلة المنافذ.",
+      "فصل – تقليل – عدم المرونة."
+    ],
+    "answer": 1,
+    "exp": "التكامل يعني قيام المنشأة بوظائف أكثر من مرحلة (دمج العمليات لا فصلها)، مما «يقلل» تكاليف التخزين والنقل، ولكن من عيوبه الأساسية «عدم المرونة»."
+  },
+  {
+    "id": 28,
+    "unit": "الوحدة الثالثة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "عند دراسة الفجوات والقطاعات التسويقية، أيُّ جملة مما يلي تُعد صحيحة بدقة؟",
+    "options": [
+      "الفجوة الزمنية تظهر أساساً في السلع المعمرة لا الموسمية.",
+      "في فجوة المعلومات لا يعرف المستهلكون مصادر إنتاج السلع.",
+      "الجمعيات التعاونية تهدف لتحقيق أقصى ربح وليس خدمة الأعضاء.",
+      "معظم الفجوات تكون أكبر في السلع الصناعية مقارنة بالسلع الاستهلاكية."
+    ],
+    "answer": 1,
+    "exp": "في «فجوة المعلومات» لا يعرف المستهلكون مصادر إنتاج السلع. أما الفجوة الزمنية فتظهر في السلع الموسمية، والجمعيات التعاونية تهدف لخدمة الأعضاء أولاً، والفجوات أكبر في السلع الاستهلاكية."
+  },
+  {
+    "id": 29,
+    "unit": "الوحدة الثالثة",
+    "type": "تحليلي",
+    "diff": "صعب جداً",
+    "q": "ما الوصف الصحيح لقناة التوزيع التالية: (منتج ← وكيل ← موزع صناعي ← مشتري صناعي)، وما نوع صناعة السيارات؟",
+    "options": [
+      "أقصر منافذ التوزيع، والسيارات صناعة استخراجية.",
+      "أطول منافذ التوزيع الصناعية، والسيارات صناعة تجميعية.",
+      "قناة استهلاكية مباشرة، والسيارات صناعة تحليلية.",
+      "لا توجد وسطاء في هذه القناة."
+    ],
+    "answer": 1,
+    "exp": "قناة (منتج ← وكيل ← موزع صناعي ← مشتري صناعي) هي «أطول منافذ التوزيع» الصناعية، وتُعد صناعة السيارات مثالاً على «الصناعة التجميعية» (تجميع المواد في سلعة واحدة)."
+  },
+  {
+    "id": 30,
+    "unit": "الوحدة الثالثة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "إذا استبعدت المنظمة وسيطاً من قناة التوزيع، فماذا يحدث لوظائف ذلك الوسيط؟ وهل يكفي المنتج الجيد والسعر المناسب للنجاح؟",
+    "options": [
+      "تختفي الوظائف تماماً، ويكفي المنتج والسعر المناسبان دون التوزيع.",
+      "تنتقل الوظائف للأمام (للمستهلك/التاجر التالي) أو للخلف (للمنتج)، ولا يكفي المنتج والسعر دون توزيع.",
+      "يتحملها المستهلك وحده في كل الأحوال، والمنتج الجيد يبيع نفسه.",
+      "يُلغى استخدام الوسطاء لأنه يعيق المركز التنافسي دائماً."
+    ],
+    "answer": 1,
+    "exp": "استبعاد المنظمة لا يُلغي وظائفها بل ينقلها للأمام أو للخلف (قاعدة أساسية في التوزيع)، كما لا يكفي المنتج الجيد والسعر المناسب لنجاح المزيج التسويقي دون التوزيع."
+  },
+  {
+    "id": 31,
+    "unit": "الوحدة الرابعة",
+    "type": "تمييز مفاهيم",
+    "diff": "فخ مركب",
+    "q": "أيُّ تمييز دقيق يفرّق بين التسويق بالكلمة المنطوقة (WOM) والتسويق بالضجة (Buzz) والتسويق الفيروسي (Viral)؟",
+    "options": [
+      "الثلاثة مصطلحات متطابقة تماماً ولا يوجد بينها أي اختلاف.",
+      "الكلمة المنطوقة تلقائي وعفوي، الضجة مخطط له ويبدو طبيعياً بوسائل متعددة، والفيروسي يعتمد على الروابط الرقمية والفيروسات.",
+      "الضجة يحدث إلكترونياً فقط، والفيروسي يحدث وجهاً لوجه فقط.",
+      "التسويق بالضجة هو نفسه تنشيط المبيعات."
+    ],
+    "answer": 1,
+    "exp": "هذا أهم فرق في الوحدة الرابعة: WOM = عفوي وتلقائي؛ Buzz = مخطط له لكنه يبدو طبيعياً ويستخدم وسائل متعددة (إلكترونية وواقعية)؛ Viral = يعتمد على الروابط الرقمية."
+  },
+  {
+    "id": 32,
+    "unit": "الوحدة الرابعة",
+    "type": "حقائق وتواريخ",
+    "diff": "صعب",
+    "q": "متى ظهر مفهوم التسويق بالضجة على الإنترنت لأول مرة؟ وما الهدف الأساسي منه؟",
+    "options": [
+      "عام 1990 — تقليل المحادثات بين المستهلكين.",
+      "عام 1997 — زيادة المحادثات والمشاركات بين المستهلكين حول المنتج.",
+      "عام 2000 — إلغاء الإعلانات التقليدية فور ظهور الشبكات الاجتماعية.",
+      "عام 2011 — الاعتماد على الإعلانات التلفزيونية فقط."
+    ],
+    "answer": 1,
+    "exp": "ظهر مفهوم التسويق بالضجة على الإنترنت لأول مرة عام 1997 (سؤال الاختياري 21)، وهدفه زيادة المحادثات والمشاركات بين المستهلكين بعضهم البعض."
+  },
+  {
+    "id": 33,
+    "unit": "الوحدة الرابعة",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "في حملة تسويق بالضجة: شخص يسلّم عينات مجانية للمستهلكين، وآخر يتابع ردود أفعالهم ويكتب عنها تقارير للوكالة. الترتيب الصحيح لوظيفتيهما هو:",
+    "options": [
+      "الأول: الباحث — الثاني: الموزع.",
+      "الأول: الموزع — الثاني: الباحث.",
+      "الأول: المؤثر — الثاني: المصدق.",
+      "كلاهما مسؤولان عن تحديد سعر المنتج."
+    ],
+    "answer": 1,
+    "exp": "الموزع يختص بتسليم العينات المجانية وأنشطة التسويق المباشر، بينما الباحث يختص بكتابة التقارير ومتابعة وتقييم ردود أفعال العملاء."
+  },
+  {
+    "id": 34,
+    "unit": "الوحدة الرابعة",
+    "type": "اختيار دقيق",
+    "diff": "صعب جداً",
+    "q": "أيُّ بديل «ليس» من الأبعاد أو الأدوات الخاصة بالتسويق بالضجة؟",
+    "options": [
+      "خلق الضجة واستراتيجية زرع الفكرة.",
+      "خلق حوافز المشاركة باستخدام المدونات وغرف الدردشة والرسائل النصية.",
+      "تحديد سعر المنتج كأحد أبعاد التسويق بالضجة.",
+      "تحديد الأشخاص المؤثرين كعنصر رئيسي لنجاح الحملة."
+    ],
+    "answer": 2,
+    "exp": "تحديد سعر المنتج ليس من أبعاد التسويق بالضجة (سؤال الاختياري 26). أما الهواتف المحمولة والرسائل النصية والمدونات وغرف الدردشة فهي من أدواته الفعّالة."
+  },
+  {
+    "id": 35,
+    "unit": "الوحدة الرابعة",
+    "type": "استراتيجي",
+    "diff": "صعب",
+    "q": "ما أبرز فائدتين لـ«استراتيجية زرع الفكرة»؟ وما الذي ينبغي مراعاته في المكافآت المقدمة للأفراد؟",
+    "options": [
+      "سهولة السيطرة الكاملة + مكافآت ضخمة جداً لتحفيز المبالغة.",
+      "ارتفاع المصداقية وانخفاض التكلفة (رغم صعوبة السيطرة على بدء الانتشار) + مكافآت متوازنة ومعقولة دون مبالغة.",
+      "ارتفاع التكلفة وبطء الشراء + تقديمها من المشاهير فقط.",
+      "ضمان النجاح عبر المدونات المزيفة ورشوة المدونين."
+    ],
+    "answer": 1,
+    "exp": "استراتيجية زرع الفكرة تحقق «ارتفاع المصداقية وانخفاض التكلفة» رغم صعوبة السيطرة على بدء الانتشار، ويجب أن تكون المكافآت «متوازنة ومعقولة» دون تحفيز للمبالغة."
+  },
+  {
+    "id": 36,
+    "unit": "الوحدة الرابعة",
+    "type": "أخلاقيات",
+    "diff": "صعب",
+    "q": "ما الأثر الفعلي لممارسات مثل إنشاء «مدونات مزيفة» أو «رشوة المدونين» أو «انتهاك الخصوصية» في حملات الضجة؟",
+    "options": [
+      "تحقق ولاءً دائماً للعلامة التجارية لأن الجمهور يفضل الإثارة.",
+      "تزيد المبيعات على المدى الطويل ولا تضر بالمصداقية.",
+      "قد تحقق أرباحاً في المدى القصير، لكنها تؤدي إلى نتائج عكسية في المدى الطويل وتفقد العلامة مصداقيتها.",
+      "تُعد ممارسة مقبولة طالما ترفع عدد المشاركات الرقمية."
+    ],
+    "answer": 2,
+    "exp": "هذه الممارسات غير الأخلاقية قد تجلب ربحاً قصير الأجل لكنها تضر بالعلامة التجارية وتفقدها مصداقيتها عند اكتشافها على المدى الطويل."
+  },
+  {
+    "id": 37,
+    "unit": "الوحدة الرابعة",
+    "type": "اختيار دقيق",
+    "diff": "فخ مركب",
+    "q": "في أي مجتمع افتراضي تُقسم فئات المشاركين في وسائل التواصل الاجتماعي إلى ثلاث مجموعات رئيسية هي:",
+    "options": [
+      "مشاهير وأفراد ومستهلكون.",
+      "منتجون وموزعون وبائعون.",
+      "وسطاء ومنافسون ومستهلكون.",
+      "المصدقون والباحثون والمؤثرون."
+    ],
+    "answer": 3,
+    "exp": "سؤال الاختياري 27: تنقسم فئات المشاركين في المجتمع الافتراضي إلى ثلاث مجموعات: المصدقون (المؤيدون/الموزعون)، والباحثون، والمؤثرون."
+  },
+  {
+    "id": 38,
+    "unit": "الوحدة الخامسة",
+    "type": "تمييز مفاهيم",
+    "diff": "فخ مركب",
+    "q": "ما المصطلح الشامل الذي يضم كلاً من الواقع الافتراضي (VR) والمعزز (AR) والمختلط (MR) معاً؟ ومن أول من استخدم مصطلح الواقع المعزز عام 1992؟",
+    "options": [
+      "الواقع المختلط (MR) — أزوما (Azuma).",
+      "الواقع الممتد (XR) — توم كاردن (Tom Caudell).",
+      "الواقع الافتراضي (VR) — لسونر لاند.",
+      "الواقع الرقمي فقط — جيف بيزوس."
+    ],
+    "answer": 1,
+    "exp": "الواقع الممتد (XR) هو المظلة الشاملة لكل من VR وAR وMR. وأول من استخدم مصطلح الواقع المعزز عام 1992 هو «توم كاردن» (وليس لسونر لاند). أما أزوما (Azuma) فقد قدّم أحد أشهر تعريفات الواقع المعزز."
+  },
+  {
+    "id": 39,
+    "unit": "الوحدة الخامسة",
+    "type": "تحليلي",
+    "diff": "صعب جداً",
+    "q": "مقارنة بين ثلاث تجارب: (1) وضع أريكة افتراضية داخل غرفة العميل الحقيقية، (2) الدخول بنظارة إلى عالم ثلاثي الأبعاد يعزل المستخدم تماماً، (3) تفاعل عنصر رقمي مع يد المستخدم الواقعية داخل بيئة واحدة في الوقت الفعلي. الترتيب الصحيح هو:",
+    "options": [
+      "(1) VR — (2) AR — (3) XR.",
+      "(1) AR — (2) VR — (3) MR.",
+      "(1) MR — (2) AR — (3) VR.",
+      "(1) AR — (2) MR — (3) VR."
+    ],
+    "answer": 1,
+    "exp": "(1) إضافة عنصر رقمي للواقع الحقيقي = AR (الواقع المعزز). (2) عزل المستخدم في عالم افتراضي كامل = VR (الواقع الافتراضي). (3) تفاعل الكائنات الحقيقية والافتراضية في الوقت الفعلي = MR (الواقع المختلط)."
+  },
+  {
+    "id": 40,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "الفرق الجوهري بين «الواقع المعزز الثابت» و«الواقع المعزز الديناميكي» هو أن:",
+    "options": [
+      "الثابت يعمل بدون إنترنت والديناميكي يعمل فقط بنظارات VR.",
+      "الثابت يحتفظ بالعناصر الافتراضية في مواقع مكانية ثابتة دون استجابة لتغيرات البيئة، بينما الديناميكي يتكيف ويتفاعل مع المستخدم والتغيرات في الوقت الفعلي.",
+      "الديناميكي يفصل المستخدم عن الواقع الحقيقي بالكامل كالواقع الافتراضي.",
+      "الثابت يتيح تفاعل المستخدمين الآخرين بينما الديناميكي يقتصر على الصور الثابتة."
+    ],
+    "answer": 1,
+    "exp": "الواقع المعزز الثابت يحتفظ بموقع ثابت للعناصر دون استجابة لتغيرات البيئة؛ أما الديناميكي فيتفاعل ويستجيب للمستخدم وتغيرات العالم الحقيقي في الوقت الفعلي."
+  },
+  {
+    "id": 41,
+    "unit": "الوحدة الخامسة",
+    "type": "تحليلي",
+    "diff": "فخ مركب",
+    "q": "عندما يقوم عميل بتكبير صورة منتج أو الضغط على رابط داخل تطبيق تسوق، فهذا يُسمى تفاعلاً من نوع (....)، وعندما يقرأ مراجعات عملاء آخرين فهذا (....)، وعندما يتواصل مع عملاء آخرين فهذا (....):",
+    "options": [
+      "مستخدم مع نظام – مستخدم مع محتوى – مستخدم مع مستخدم.",
+      "مستخدم مع محتوى – مستخدم مع نظام – نظام مع محتوى.",
+      "مستخدم مع مستخدم – تفاعل آلي – تفاعل غير متزامن.",
+      "مستخدم مع نظام – مستخدم مع مستخدم – مستخدم مع محتوى."
+    ],
+    "answer": 0,
+    "exp": "تكبير الصور/الروابط/تشغيل فيديو = مستخدم مع نظام (System). قراءة المراجعات/الوثائق = مستخدم مع محتوى. تواصل العملاء مع بعضهم = مستخدم مع مستخدم."
+  },
+  {
+    "id": 42,
+    "unit": "الوحدة الخامسة",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب جداً",
+    "q": "تعتمد «تفاعلية النظام» في الواقع المعزز على العلاقات الشخصية للمستخدمين، بينما تشير «الحداثة» إلى مجرد كون التقنية جديدة زمنياً.",
+    "options": [
+      "العبارة صحيحة بالكامل.",
+      "الشق الأول صحيح والثاني خطأ.",
+      "الشق الأول خطأ والثاني صحيح.",
+      "العبارة خطأ بالكامل."
+    ],
+    "answer": 3,
+    "exp": "الاثنان خطأ: تفاعلية النظام تخص الخصائص التقنية (الروابط، التكبير، الفيديو) وليست العلاقات الشخصية. والحداثة تعني تقديم «محتوى فريد ومبتكر ومخصص» وليست مجرد الجدة الزمنية."
+  },
+  {
+    "id": 43,
+    "unit": "الوحدة الخامسة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "في بُعد «الوضوح الحسي أو الحيوية»، ما الذي يصف بدقة كلاً من «الاتساع» و«العمق»؟",
+    "options": [
+      "العمق هو عدد الحواس والأنشطة، والاتساع هو دقة التصميم ثلاثي الأبعاد.",
+      "الاتساع هو عدد الحواس والأنشطة التي يثيرها الوسيط في الوقت نفسه، والعمق هو شدة وغنى تلك المثيرات الحسية.",
+      "الاتساع والعمق يتكونان من السرعة والمحاكاة فقط.",
+      "الوضوح البصري يقتصر على حجم شاشة الهاتف الذكي."
+    ],
+    "answer": 1,
+    "exp": "في أسئلة المراجعة (ص7 س147 و151): «اتساع الوضوح الحسي» هو عدد الحواس والأنشطة في الوقت المناسب نفسه (وليس العمق)."
+  },
+  {
+    "id": 44,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "فخ مركب",
+    "q": "أيُّ بُعد من أبعاد الواقع الافتراضي (VR) يشير إلى «قمة النظام على الاستجابة الفورية لتصرفات المستخدم لمنع الانفصال المعرفي بين الفعل ورد الفعل»؟",
+    "options": [
+      "البُعد الحسي.",
+      "البُعد الزمني (التغذية الراجعة الفورية).",
+      "بُعد الواقعية.",
+      "بُعد الحرية الحركية."
+    ],
+    "answer": 1,
+    "exp": "فخ شهير في ص3 س42: الاستجابة الفورية لتصرفات المستخدم هي «البُعد الزمني / التغذية الفورية» (أما تحفيز الحواس فهو «البُعد الحسي»)."
+  },
+  {
+    "id": 45,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "ما العوامل التقنية الثلاثة التي تؤثر في «التفاعلية» داخل الواقع الافتراضي؟",
+    "options": [
+      "التكلفة والسعر والتوزيع.",
+      "السرعة والمحاكاة والمنطق.",
+      "الإعلان والنشر والعلاقات العامة.",
+      "الاستماع والوصف والتقبل."
+    ],
+    "answer": 1,
+    "exp": "تتأثر التفاعلية بعوامل تقنية ثلاثة محددة نصاً في المراجعة (ص7 س143): السرعة، المحاكاة، والمنطق."
+  },
+  {
+    "id": 46,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيُّ بُعد من أبعاد «تجربة العلامة الافتراضية» يرتبط بتكوين الانطباعات الأولية والانتماء، وأيُّ بُعد يرتبط بتحفيز التفكير والاستكشاف وتقييم المعلومات (وليس السلوك الشرائي الفعلي)؟",
+    "options": [
+      "العاطفي للانطباعات الأولية — السلوكي للاستكشاف والتعلم.",
+      "الحسي للانطباعات الأولية — المعرفي/الفكري للتفكير والاستكشاف والتعلم.",
+      "الاجتماعي للتصميم البصري — الحسي للسلوك الشرائي الفعلي.",
+      "تجربة العلامة الافتراضية تعتمد على تصميم الموقع وسهولة استخدامه فقط."
+    ],
+    "answer": 1,
+    "exp": "البُعد الحسي يسهم في تكوين الانطباعات الأولية وتعزيز الانتماء، بينما يركز البُعد المعرفي/الفكري على العمليات الذهنية (التفكير، الاستكشاف، التعلم) وليس السلوك الشرائي الفعلي."
+  },
+  {
+    "id": 47,
+    "unit": "الوحدة الخامسة",
+    "type": "تحليلي",
+    "diff": "صعب جداً",
+    "q": "عميل يتسوق عبر متجر افتراضي فاندمج كلياً وفقد الشعور بمرور الوقت وأصبحت أفعاله تلقائية وسلسة. هذه الحالة تُسمى «تجربة التدفق»، ومتى «لا» تتحقق؟",
+    "options": [
+      "تتحقق فقط إذا كانت أهدافه غامضة وغاب عنه الشعور بالسيطرة.",
+      "لا تتحقق عندما يكون مستوى التحديات التي يواجهها العميل أكثر بكثير من مهاراته.",
+      "لا تتحقق إذا حصل العميل على تغذية راجعة فورية وواضحة.",
+      "تتحقق فقط عندما ينشغل العميل بذاته ومظهره أثناء التفاعل."
+    ],
+    "answer": 1,
+    "exp": "الشرط الأول لتجربة التدفق هو «التوازن والتوافق بين التحدي والمهارة». فإذا كانت التحديات أكبر من مهارات العميل لا يتحقق التدفق (س57 ص3)."
+  },
+  {
+    "id": 48,
+    "unit": "الوحدة الخامسة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "ما المفهوم الذي يُعد «النتيجة النهائية المتوقعة» لتجربة العلامة الافتراضية ويعكس حالة ديناميكية من التوازن بين منافع التكنولوجيا الرقمية وآثارها السلبية المحتملة؟",
+    "options": [
+      "تجربة التدفق الرقمي.",
+      "الانغماس الكلي.",
+      "الرفاهية الرقمية للعملاء.",
+      "اليقظة الذهنية."
+    ],
+    "answer": 2,
+    "exp": "النتيجة النهائية المتوقعة لتجربة العلامة الافتراضية (ص26) هي «الرفاهية الرقمية للعملاء»، وهي التوازن بين منافع التكنولوجيا الرقمية وآثارها السلبية."
+  },
+  {
+    "id": 49,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب جداً",
+    "q": "أيٌّ مما يلي يُعد من أبعاد «اليقظة الذهنية» (آثار تحكمية معدلة) ولكنه «لا» يعني الانجراف وراء الانفعالات؟",
+    "options": [
+      "إصدار الأحكام الصارمة على الخبرات الداخلية.",
+      "عدم التفاعل مع الخبرات الداخلية (ملاحظة الأفكار والانفعالات دون الانجراف وراءها).",
+      "الانفصال عن اللحظة الراهنة والتفكير في الماضي فقط.",
+      "التفاعل العشوائي دون وعي بما يقوم به الفرد."
+    ],
+    "answer": 1,
+    "exp": "أبعاد اليقظة الذهنية الخمسة: (1) الملاحظة، (2) الوصف، (3) التصرف بوعي، (4) عدم إصدار الأحكام على الخبرة، (5) عدم التفاعل مع الخبرات الداخلية (ملاحظتها دون الانجراف وراءها)."
+  },
+  {
+    "id": 50,
+    "unit": "الوحدة الخامسة",
+    "type": "حقائق وأرقام",
+    "diff": "صعب جداً",
+    "q": "وفق ما ورد في أسئلة الصواب والخطأ بالمراجعة حول أثر الواقع الافتراضي والتقنيات الرقمية:",
+    "options": [
+      "انخفضت نسبة الفهم والاستيعاب عند استخدام الواقع الافتراضي، وزادت معدلات إرجاع المنتجات في الواقع المختلط.",
+      "ارتفعت نسبة الحضور من 72% إلى 91% في الواقع الافتراضي، وتقلل تقنيات الواقع الرقمي المخاطر والتكاليف.",
+      "يتم الانغماس الكلي عبر شاشات الهواتف العادية والانغماس الجزئي عبر نظارات VR.",
+      "الواقع الافتراضي مجرد واجهة بصرية لعرض الصور والعميل متلقٍ سلبي."
+    ],
+    "answer": 1,
+    "exp": "نعم! ورد نصاً في ص7 س153 و156 و144 و148: ارتفعت نسبة الحضور من 72% إلى 91%، والواقع الرقمي يقلل المخاطر والتكاليف ويزيد الفهم ويقلل الإرجاع، ونظارات VR تحقق انغماساً «كلياً» وليس جزئياً."
+  },
+  {
+    "id": 51,
+    "unit": "الوحدة الأولى",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب",
+    "q": "يقتصر التسويق على بيع السلع الملموسة فقط، ويُعد التسويق جزءاً من عملية البيع.",
+    "options": [
+      "العبارة صحيحة بالكامل.",
+      "الشق الأول فقط صحيح.",
+      "الشق الثاني فقط صحيح.",
+      "العبارة خطأ بالكامل."
+    ],
+    "answer": 3,
+    "exp": "كلا الشقين خطأ: التسويق يشمل السلع والخدمات والأفكار والأماكن والأشخاص والمنظمات، كما أن البيع هو جزء من عملية التسويق وليس العكس."
+  },
+  {
+    "id": 52,
+    "unit": "الوحدة الأولى",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "ما المفهوم الذي يشير إلى «شكل من أشكال الاحتياجات البشرية تشكلها ثقافة الفرد وشخصيته»؟",
+    "options": [
+      "الحاجة الأولية.",
+      "الرغبة.",
+      "الطلب.",
+      "المنفعة الحيازية."
+    ],
+    "answer": 1,
+    "exp": "الحاجة شعور بنقص أساسي، أما الرغبة فهي شكل الحاجة كما تشكلها ثقافة الفرد وشخصيته، وعندما تدعمها القوة الشرائية تصبح طلباً."
+  },
+  {
+    "id": 53,
+    "unit": "الوحدة الأولى",
+    "type": "تمييز مفاهيم",
+    "diff": "فخ مركب",
+    "q": "أيٌّ من الحاجات التالية يُصنف كـ«حاجات ثانوية تتأثر بالبيئة المحيطة»؟",
+    "options": [
+      "الطعام والشراب.",
+      "تحقيق الذات وحاجات الانتماء.",
+      "الماء والهواء فقط.",
+      "لا توجد حاجات تتأثر بالبيئة المحيطة."
+    ],
+    "answer": 1,
+    "exp": "الطعام والشراب حاجات أولية أساسية، بينما حاجات تحقيق الذات والانتماء حاجات ثانوية تتأثر بالبيئة المحيطة."
+  },
+  {
+    "id": 54,
+    "unit": "الوحدة الأولى",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "يُعرَّف «السوق» في علم التسويق بدقة بأنه:",
+    "options": [
+      "المكان المادي الذي يلتقي فيه البائع والمشتري فقط.",
+      "مجموعة الموردين والمنتجين لسلعة واحدة.",
+      "كافة المشترين الفعليين والمحتملين لسلعة أو خدمة والمبيعات المشتركة.",
+      "مخزون الشركة من السلع الجاهزة للبيع."
+    ],
+    "answer": 2,
+    "exp": "لا يقتصر السوق على المكان المادي، بل يشمل كافة المشترين الفعليين والمحتملين لسلعة ما في الوقت الفعلي أو المستقبل."
+  },
+  {
+    "id": 55,
+    "unit": "الوحدة الأولى",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب",
+    "q": "إذا كان أداء المنتج أقل من توقعات العميل فإن العميل يكون راضياً، أما إذا تساوى الأداء مع التوقعات فيفقد العميل ولاءه فوراً.",
+    "options": [
+      "العبارة صحيحة بالكامل.",
+      "العبارة خطأ بالكامل.",
+      "الشق الأول فقط صحيح.",
+      "الشق الثاني فقط صحيح."
+    ],
+    "answer": 1,
+    "exp": "إذا كان الأداء أقل من التوقعات يكون العميل غير راضٍ. يتحقق الرضا عندما يتساوى أداء المنتج مع توقعات العميل أو يفوقها، وقد يصل للولاء."
+  },
+  {
+    "id": 56,
+    "unit": "الوحدة الأولى",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "أيُّ عبارة تعبّر بدقة عن الفرق الجوهري بين السلعة والخدمة؟",
+    "options": [
+      "الخدمة يمكن تخزينها ويسهل قياس جودتها قبل الاستهلاك.",
+      "السلعة مادية ملموسة يمكن تخزينها ويسهل قياس جودتها، بينما تتسم الخدمة بتزامن إنتاجها واستهلاكها في نفس الوقت.",
+      "كلاهما غير ملموس ولا يمكن تخزينه.",
+      "الإعلان يخص السلع فقط دون الخدمات."
+    ],
+    "answer": 1,
+    "exp": "السلع مادية ملموسة وقابلة للتخزين ويسهل قياس جودتها، أما الخدمات فتتسم بتزامن إنتاجها واستهلاكها في آن واحد."
+  },
+  {
+    "id": 57,
+    "unit": "الوحدة الأولى",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيٌّ مما يلي يُعد من مكونات مفهوم «إدارة علاقات العملاء» (CRM)؟",
+    "options": [
+      "قاعدة بيانات العملاء فقط.",
+      "الاتصالات التسويقية فقط.",
+      "خدمة العملاء فقط.",
+      "جميع ما سبق (قاعدة بيانات العملاء، الاتصالات التسويقية، وخدمة العملاء)."
+    ],
+    "answer": 3,
+    "exp": "ورد نصاً في الاختياري (س9 ص9) أن مكونات إدارة علاقات العملاء تشمل الثلاثة معاً: قاعدة بيانات العملاء، والاتصالات التسويقية، وخدمة العملاء."
+  },
+  {
+    "id": 58,
+    "unit": "الوحدة الأولى",
+    "type": "تحليلي",
+    "diff": "فخ مركب",
+    "q": "«التسويق يحقق الأرباح من خلال زيادة حجم المبيعات وليس من خلال رضا العملاء». ما تقييمك لهذه العبارة؟",
+    "options": [
+      "صحيحة لأن المبيعات هي هدف التسويق الوحيد.",
+      "خطأ لأن البيع هو الذي يركز على حجم المبيعات، أما التسويق فيحقق الأرباح من خلال رضا العملاء.",
+      "صحيحة في المنظمات غير الهادفة للربح فقط.",
+      "خطأ لأن التسويق لا يهدف إطلاقاً لتحقيق أي أرباح."
+    ],
+    "answer": 1,
+    "exp": "من أهم الفروق بين البيع والتسويق (ص4 س72 و73): البيع يحقق أرباحه من حجم المبيعات، أما التسويق فيحقق أرباحه من رضا العملاء."
+  },
+  {
+    "id": 59,
+    "unit": "الوحدة الأولى",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب",
+    "q": "«التبادل» هو جوهر عملية التسويق، و«التسويق» هو مجموعة من الأنشطة تهدف إلى إتمام عملية التبادل، و«المنظمات غير الهادفة للربح» لا تمارس التسويق.",
+    "options": [
+      "العبارة صحيحة بالكامل.",
+      "الجزءان الأول والثاني صحيحان والثالث خطأ.",
+      "الجزء الثالث فقط صحيح.",
+      "العبارة خطأ بالكامل."
+    ],
+    "answer": 1,
+    "exp": "التبادل بالفعل هو جوهر عملية التسويق، لكن الخطأ في الجزء الثالث؛ فالتسويق تمارسه المنظمات الهادفة للربح وغير الهادفة للربح معاً."
+  },
+  {
+    "id": 60,
+    "unit": "الوحدة الأولى",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "«ليس هناك اختلاف بين المنفعة أو الخدمة الرئيسية التي يحصل عليها العميل من المنتجات الجديدة، ولا توجد اختلافات جوهرية بين مستويات المنتج الجديد». التقييم الصحيح هو:",
+    "options": [
+      "العبارتان صحيحتان.",
+      "الشق الأول صحيح والثاني خطأ.",
+      "الشق الأول خطأ والثاني صحيح.",
+      "العبارتان خطأ."
+    ],
+    "answer": 1,
+    "exp": "المنفعة الرئيسية (المنتج الأساسي) لا يختلف عليها العملاء (ص1 س18 صح)، لكن توجد اختلافات جوهرية بين مستويات المنتج لأن لكل منتج خصائص مختلفة (س17 خطأ)."
+  },
+  {
+    "id": 61,
+    "unit": "الوحدة الأولى",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "تُعد «التعبئة والتغليف» من عناصر:",
+    "options": [
+      "المنتج الأساسي.",
+      "المنتج الحقيقي.",
+      "المنتج المكمل.",
+      "عناصر التسويق العكسي."
+    ],
+    "answer": 1,
+    "exp": "الجودة والعلامة التجارية والتغليف جميعها من عناصر «المنتج الحقيقي» (س32 وس68 اختياري)."
+  },
+  {
+    "id": 62,
+    "unit": "الوحدة الأولى",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب جداً",
+    "q": "السلع التي تُشترى بأقل جهد وتتوفر في أماكن كثيرة هي (....)، بينما السلع التي يُقارن فيها العميل بين الماركات بدقة هي (....):",
+    "options": [
+      "الميسرة — التسوق.",
+      "التسوق — الخاصة.",
+      "الخاصة — الميسرة.",
+      "متذبذبة الشراء — الطوارئ."
+    ],
+    "answer": 0,
+    "exp": "السلع الميسرة تُشترى بأقل جهد ومتوفرة في كل مكان وأسعارها منخفضة نسبياً. سلع التسوق يقارن فيها العميل بين الماركات بدقة."
+  },
+  {
+    "id": 63,
+    "unit": "الوحدة الأولى",
+    "type": "اختيار دقيق",
+    "diff": "فخ مركب",
+    "q": "السلع التي يبذل المشتري «جهداً خاصاً» للحصول عليها تُعرف بـ(....)، وتُعد «المجلات» وفق تصنيف المراجعة من السلع (....):",
+    "options": [
+      "الميسرة — الخاصة.",
+      "الخاصة — متذبذبة الشراء.",
+      "التسوق — الطوارئ.",
+      "الصناعية — المتكررة."
+    ],
+    "answer": 1,
+    "exp": "السلع الخاصة يبذل المشتري جهداً خاصاً للحصول عليها (س133 صح)، والمجلات صُنفت في الاختياري (س35) ضمن السلع «متذبذبة الشراء»."
+  },
+  {
+    "id": 64,
+    "unit": "الوحدة الأولى",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "أيُّ جملة تخص «مرحلة التقديم» و«مرحلة النضج» في دورة حياة المنتج تُعد صحيحة؟",
+    "options": [
+      "في التقديم تصل المبيعات للذروة، وفي النضج تبدأ من الصفر.",
+      "في التقديم تبدأ المبيعات من الصفر ومعدل نمو منخفض، وفي النضج تستمر المبيعات في الزيادة ولكن بمعدل أقل.",
+      "في التقديم تتوقف المبيعات، وفي النضج يجب تغطية التكاليف المتغيرة فقط.",
+      "في النمو تنخفض المبيعات تدريجياً."
+    ],
+    "answer": 1,
+    "exp": "ورد نصاً في ص7 س139 و140: في مرحلة التقديم تبدأ المبيعات من الصفر، وفي مرحلة النضج تستمر في الزيادة ولكن بمعدل أقل."
+  },
+  {
+    "id": 65,
+    "unit": "الوحدة الأولى",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيُّ عنصر مما يلي يُعد من «المزيج الترويجي» ويشمل «نشر المنتج في أماكن المستهلكين»؟",
+    "options": [
+      "البيع الشخصي.",
+      "تنشيط المبيعات.",
+      "النشر.",
+      "العلاقات العامة."
+    ],
+    "answer": 2,
+    "exp": "في إجابة السؤال الرابع المقالي (ص17): النشر = نشر المنتج في أماكن المستهلكين، وتنشيط المبيعات = توزيع عينات مجانية، والبيع الشخصي = اتصال مباشر."
+  },
+  {
+    "id": 66,
+    "unit": "الوحدة الأولى",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "تستهدف حملة تسويقية ترويج «فكرة اجتماعية» كالحد من التدخين أو ترشيد المياه. هذا النوع يُعرف بـ:",
+    "options": [
+      "التسويق الفيروسي.",
+      "التسويق الاجتماعي.",
+      "التسويق المتزامن.",
+      "التسويق بالضجة."
+    ],
+    "answer": 1,
+    "exp": "التسويق الاجتماعي يهدف إلى ترويج فكرة اجتماعية (ص7 س137 صح)."
+  },
+  {
+    "id": 67,
+    "unit": "الوحدة الأولى",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "ما الأساس الذي يتوقف عليه تحديد «المزيج التسويقي» المناسب للمنشأة؟",
+    "options": [
+      "مقدار الإنتاج المتاح في المصنع فقط.",
+      "فهم وتحديد الحاجات والرغبات لجمهور العملاء المستهدفين.",
+      "أسعار المنافسين وحدها.",
+      "ميزانية الإعلان التلفزيوني فقط."
+    ],
+    "answer": 1,
+    "exp": "يتوقف تحديد المزيج التسويقي على فهم وتحديد الحاجات والرغبات لجمهور العملاء المستهدفين (ص5 س81 صح)."
+  },
+  {
+    "id": 68,
+    "unit": "الوحدة الأولى",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "مَن المسؤول عن التحكم في عناصر المزيج التسويقي (المنتج، السعر، المكان، الترويج) داخل المنظمة؟",
+    "options": [
+      "العملاء وحدهم.",
+      "مدير التسويق.",
+      "قسم الإنتاج فقط.",
+      "السمسار الخارجي."
+    ],
+    "answer": 1,
+    "exp": "المزيج التسويقي هو أدوات يتحكم فيها مدير التسويق (ص6 س123 صح)."
+  },
+  {
+    "id": 69,
+    "unit": "الوحدة الأولى",
+    "type": "اختيار دقيق",
+    "diff": "فخ مركب",
+    "q": "في المقارنة بين البيع والتسويق، مَن الذي يركز على «تخطيط طويل الأجل لحاجات العملاء» ومَن الذي يحقق «إيرادات مباشرة» عبر المقابلات والمكالمات؟",
+    "options": [
+      "البيع طويل الأجل، والتسويق يحقق إيرادات مباشرة.",
+      "التسويق طويل الأجل، والبيع يحقق إيرادات مباشرة عبر المقابلات والمكالمات والتفاوض المباشر.",
+      "كلاهما قصير الأجل.",
+      "كلاهما يبدأ بعد الإنتاج."
+    ],
+    "answer": 1,
+    "exp": "من جدول المقارنة (ص18): التسويق طويل الأجل ويبدأ قبل الإنتاج، أما البيع فيحقق إيرادات مباشرة عبر مقابلات ومكالمات وتفاوض مباشر."
+  },
+  {
+    "id": 70,
+    "unit": "الوحدة الأولى",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب",
+    "q": "استخدام الإعلانات المناسبة لتسويق المنتج الجديد يُعد أحد أسباب فشله، وتتميز السلع الميسرة بأن أسعارها مرتفعة نسبياً.",
+    "options": [
+      "العبارة صحيحة بالكامل.",
+      "الشق الأول فقط صحيح.",
+      "الشق الثاني فقط صحيح.",
+      "العبارة خطأ بالكامل."
+    ],
+    "answer": 3,
+    "exp": "الإعلانات المناسبة من أسباب «نجاح» المنتج الجديد وليس فشله، والسلع الميسرة أسعارها «منخفضة نسبياً» وليست مرتفعة."
+  },
+  {
+    "id": 71,
+    "unit": "الوحدة الثانية",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "على أي أساس يقوم «المنهج الإداري» في دراسة التسويق؟",
+    "options": [
+      "دراسة السلع من حيث خصائصها فقط.",
+      "تحليل سلوك المستهلك فقط.",
+      "تطبيق وظائف الإدارة على الأنشطة التسويقية.",
+      "دراسة المؤسسات التي تؤدي الوظائف فقط."
+    ],
+    "answer": 2,
+    "exp": "يقوم المنهج الإداري على تطبيق وظائف الإدارة (التخطيط، التنظيم، التوجيه، الرقابة) على الأنشطة التسويقية (س11 اختياري ص9)."
+  },
+  {
+    "id": 72,
+    "unit": "الوحدة الثانية",
+    "type": "اختيار دقيق",
+    "diff": "فخ مركب",
+    "q": "أيٌّ مما يلي «ليس» من المبررات التي تؤكد أهمية استخدام المنهج الإداري في دراسة التسويق؟",
+    "options": [
+      "وضع المستهلك في قمة الأولويات.",
+      "المنافسة والحاجة لرفع الكفاءة والفاعلية.",
+      "أنه يحول دون الاستفادة من المدارس الإدارية المختلفة.",
+      "الاعتماد على العلوم الأخرى كالأساليب الكمية ونظم المعلومات والذكاء الاصطناعي."
+    ],
+    "answer": 2,
+    "exp": "المنهج الإداري لا يقف جامداً ولا يحول دون الاستفادة من المدارس الإدارية المختلفة بل يستفيد منها (س12 اختياري ص9)."
+  },
+  {
+    "id": 73,
+    "unit": "الوحدة الثانية",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "في سياق اعتبارات المنهج الإداري، ما المقصود بـ«الشمولية» و«سهولة الفهم»؟",
+    "options": [
+      "الشمولية: انخفاض السعر — سهولة الفهم: كثرة الإعلانات.",
+      "الشمولية: توافر المنتج بكل مشتملاته — سهولة الفهم: توضيح كل مميزات وصفات المنتج للعميل بسهولة.",
+      "الشمولية: البيع في دولة واحدة — سهولة الفهم: السرية التامة.",
+      "كلاهما يخص الرقابة المالية فقط."
+    ],
+    "answer": 1,
+    "exp": "ورد نصاً في ص16: الشمولية تعني أن المنتج متوفر بكل مشتملاته، وسهولة الفهم تعني أن نوع التسويق يوضح للعميل كل مميزات وصفات المنتج بسهولة."
+  },
+  {
+    "id": 74,
+    "unit": "الوحدة الثانية",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "ما المقصود بـ«التكتلات الاقتصادية» في عصر المنهج الإداري؟",
+    "options": [
+      "إغلاق الأسواق المحلية أمام الاستثمارات.",
+      "دخول أكثر من دولة في صناعة معينة.",
+      "تحويل القطاع الخاص إلى قطاع حكومي.",
+      "دمج إدارة التسويق بإدارة الإنتاج فقط."
+    ],
+    "answer": 1,
+    "exp": "التكتلات الاقتصادية (ص16): دخول أكثر من دولة في صناعة معينة، بينما الخصخصة هي تحويل القطاع الحكومي إلى قطاع خاص."
+  },
+  {
+    "id": 75,
+    "unit": "الوحدة الثانية",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب",
+    "q": "يوجد تقسيم واحد وموحد متفق عليه بين جميع الباحثين للوظائف التسويقية.",
+    "options": [
+      "صحيح لأن كل الكتب تعتمد تصنيفاً واحداً.",
+      "خطأ لأنه لا يوجد تقسيم واحد وموحد متفق عليه بين الباحثين.",
+      "صحيح فقط في السلع الصناعية.",
+      "صحيح فقط في التسويق الرقمي."
+    ],
+    "answer": 1,
+    "exp": "ورد نصاً في ص5 س94 وص16: لا يوجد تقسيم واحد وموحد للوظائف التسويقية."
+  },
+  {
+    "id": 76,
+    "unit": "الوحدة الثانية",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيٌّ مما يلي يُعد من «الوظائف الخاصة بالانتقال المادي للسلع والخدمات»؟",
+    "options": [
+      "إثارة الطلب والتفاوض.",
+      "النقل والتخزين واللف والحزم والتقسيم والتدرج والتجميع.",
+      "التمويل وتخطيط السياسة.",
+      "نقل الملكية وتقديم النصائح."
+    ],
+    "answer": 1,
+    "exp": "الانتقال المادي يشمل: النقل، التخزين، اللف والحزم، والتقسيم والتدرج والتجميع (ص16)."
+  },
+  {
+    "id": 77,
+    "unit": "الوحدة الثانية",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "في التقسيم الشائع للوظائف التسويقية، تُدرج وظيفتا «التمويل وتوفير المعلومات التسويقية» ضمن:",
+    "options": [
+      "وظائف المبادلة.",
+      "وظائف الانتقال المادي.",
+      "الوظائف المساعدة (المتعلقة بالوظائف).",
+      "لا تُعدان من الوظائف التسويقية أصلاً."
+    ],
+    "answer": 2,
+    "exp": "ص5 س95: تعتبر وظيفتا التمويل وتوفير المعلومات التسويقية ضمن الوظائف المساعدة (وليست المبادلة)."
+  },
+  {
+    "id": 78,
+    "unit": "الوحدة الثانية",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "ما المدة الزمنية التي تمتد إليها «الخطط قصيرة الأجل»؟ وما «الخطوة السادسة والأخيرة» في تخطيط النشاط التسويقي؟",
+    "options": [
+      "أكثر من 5 سنوات — تحديد الأهداف.",
+      "أقل من سنة — تقسيم الخطة التسويقية إلى خطط فرعية.",
+      "سنتان بالضبط — وضع الفروض التخطيطية.",
+      "أقل من شهر — تقييم البدائل."
+    ],
+    "answer": 1,
+    "exp": "الخطط قصيرة الأجل تمتد لأقل من سنة (ص5 س88)، وآخر خطوة في تخطيط النشاط التسويقي هي تقسيم الخطة إلى خطط فرعية (ص17)."
+  },
+  {
+    "id": 79,
+    "unit": "الوحدة الثانية",
+    "type": "تحليلي",
+    "diff": "صعب جداً",
+    "q": "أيُّ العوامل التالية يُعد من «الفروض التخطيطية التي لا يمكن السيطرة عليها»؟",
+    "options": [
+      "تحديد ميزانية الإعلان الداخلي.",
+      "نمو السكان ومستويات الأسعار المستقلة والبيئة السياسية.",
+      "تنظيم فرق المبيعات الداخلية.",
+      "تصميم تغليف المنتج."
+    ],
+    "answer": 1,
+    "exp": "نمو السكان ومستويات الأسعار المستقلة والبيئة السياسية من الفروض التخطيطية التي لا يمكن السيطرة عليها (ص5 س92 صح)."
+  },
+  {
+    "id": 80,
+    "unit": "الوحدة الثانية",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب",
+    "q": "الخطط العامة تُوضع على مستوى كل إدارة على حدة، أما الخطط التشغيلية فتُوضع على مستوى المشروع ككل.",
+    "options": [
+      "العبارة صحيحة.",
+      "العبارة خطأ — العكس هو الصحيح تماماً.",
+      "صحيحة فقط في الخطط طويلة الأجل.",
+      "صحيحة فقط عند وجود خصخصة ملكية."
+    ],
+    "answer": 1,
+    "exp": "العكس هو الصحيح (ص5 س93): الخطط العامة تُوضع على مستوى المشروع ككل، والتشغيلية على مستوى كل إدارة على حدة."
+  },
+  {
+    "id": 81,
+    "unit": "الوحدة الثانية",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "من النادر أن توجد خطة تسويقية ليس أمامها إلا بديل واحد. ما الخطوة التي تسبق «تقييم البدائل» مباشرة؟",
+    "options": [
+      "وضع الأهداف.",
+      "تحديد البدائل.",
+      "اختيار الخطة المقترحة.",
+      "الرقابة على الأرباح."
+    ],
+    "answer": 1,
+    "exp": "الترتيب: (1) تحديد الأهداف ← (2) وضع الفروض التخطيطية ← (3) تحديد البدائل ← (4) تقييم البدائل ← (5) اختيار الخطة المقترحة ← (6) تقسيمها لخطط فرعية."
+  },
+  {
+    "id": 82,
+    "unit": "الوحدة الثانية",
+    "type": "صح أم خطأ متقدم",
+    "diff": "فخ مركب",
+    "q": "يجب أن تلتزم إدارة التسويق بأساس واحد فقط لتقسيم عملائها ولا يجوز الجمع بين أكثر من أساس.",
+    "options": [
+      "صحيح دائماً.",
+      "خطأ — يجوز الجمع بين أكثر من أساس لتقسيم العملاء.",
+      "صحيح فقط في السوق الصناعي.",
+      "صحيح فقط في الأسواق الاحتكارية."
+    ],
+    "answer": 1,
+    "exp": "ورد نصاً في ص5 س102 (خطأ): يجوز لإدارة التسويق الجمع بين أكثر من أساس لتقسيم عملائها."
+  },
+  {
+    "id": 83,
+    "unit": "الوحدة الثانية",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "ما الفائدة الأساسية من «الرقابة على الأرباح»؟",
+    "options": [
+      "إخفاء المعايير الرقابية عن المرؤوسين.",
+      "تحديد أهمية الشركة في تحقيق هدف الربح وتقدير مدى الاستمرارية.",
+      "إلغاء التنسيق الأفقي الداخلي.",
+      "تقليص صلاحيات المديرين دون مسؤوليات."
+    ],
+    "answer": 1,
+    "exp": "تفيد الرقابة على الأرباح في تحديد أهمية الشركة في تحقيق هدف الربح وتقدير مدى الاستمرارية (ص5 س101 صح)."
+  },
+  {
+    "id": 84,
+    "unit": "الوحدة الثانية",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "أين تُصنف وظيفة «توجيه المرؤوسين لتنفيذ الأعمال»؟",
+    "options": [
+      "ضمن وظيفة التخطيط.",
+      "ضمن وظيفة التوجيه.",
+      "ضمن وظيفة الرقابة على الفعالية.",
+      "ضمن وظيفة اللف والحزم."
+    ],
+    "answer": 1,
+    "exp": "توجيه المرؤوسين لتنفيذ الأعمال هي وظيفة «التوجيه» وليس التخطيط (ص5 س91 خطأ)."
+  },
+  {
+    "id": 85,
+    "unit": "الوحدة الثانية",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "مَن يُلقَّب بـ«سيد السوق» ويُوضع في قمة الهيكل التنظيمي للمنشأة التسويقية عند دراسة سلوك المستهلك؟",
+    "options": [
+      "الوسيط الوكيل.",
+      "تاجر الجملة.",
+      "المستهلك.",
+      "المنافس الرئيسي."
+    ],
+    "answer": 2,
+    "exp": "ورد نصاً في ص19: المنشأة التسويقية تضع المستهلك في قمة الهيكل التنظيمي باعتباره «سيد السوق»."
+  },
+  {
+    "id": 86,
+    "unit": "الوحدة الثانية",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "عند جمع المعلومات في عملية اتخاذ القرار الشرائي، أيُّ تصنيف يطابق «العائلة والأصدقاء والجيران» و«وسائل الاتصال المرئية»؟",
+    "options": [
+      "الأولى: مصادر تجارية — الثانية: مصادر خبرة.",
+      "الأولى: مصادر شخصية — الثانية: مصادر عامة.",
+      "الأولى: مصادر عامة — الثانية: مصادر شخصية.",
+      "كلاهما من مصادر الخبرة."
+    ],
+    "answer": 1,
+    "exp": "ص20: الشخصية (العائلة/الأصدقاء/الجيران)، العامة (وسائل الاتصال المرئية)، التجارية (الإعلان/رجال البيع/الموزعين)، الخبرة (التعامل والفحص والاستهلاك)."
+  },
+  {
+    "id": 87,
+    "unit": "الوحدة الثانية",
+    "type": "تحليلي",
+    "diff": "فخ مركب",
+    "q": "ترتيب المعلومات، ووضع أسس معينة للاختيار، وتحديد أشكال البدائل، والمقارنة بينها — جميعها خطوات تحدث داخل مرحلة:",
+    "options": [
+      "ظهور الحاجة للشراء.",
+      "جمع المعلومات.",
+      "تقييم البدائل.",
+      "سلوك ما بعد الشراء."
+    ],
+    "answer": 2,
+    "exp": "وردت هذه الخطوات الأربع نصاً تحت مرحلة «تقييم البدائل» (ص20)."
+  },
+  {
+    "id": 88,
+    "unit": "الوحدة الثانية",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "تُقاس درجة رضا المستهلك في مرحلة «سلوك ما بعد الشراء» من خلال تحديد العلاقة بين:",
+    "options": [
+      "سعر السلعة وتكلفة نقلها.",
+      "توقعات المستهلك والأداء المدرك للمستهلك.",
+      "حجم الإنتاج وحجم الإعلانات.",
+      "عدد الوسطاء وحصة الشركة الإنتاجية."
+    ],
+    "answer": 1,
+    "exp": "ص20: تتحدد درجة الرضا في ضوء تحديد العلاقة بين توقعات المستهلك والأداء المدرك للمستهلك."
+  },
+  {
+    "id": 89,
+    "unit": "الوحدة الثانية",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "تعد المعايير الرقابية «معلومة للإدارة العليا وحدها ولا يجب أن يعلم بها المرؤوسون». ما الحكم؟",
+    "options": [
+      "صحيح لحفظ سرية الخطة.",
+      "خطأ — يجب أن يعلم بها المرؤوسون أيضاً.",
+      "صحيح في التخطيط قصير الأجل فقط.",
+      "صحيح في خصخصة الإدارة فقط."
+    ],
+    "answer": 1,
+    "exp": "ص5 س103 (خطأ): لا يكفي أن تكون المعايير الرقابية معلومة للإدارة العليا وحدها بل يجب أن يعلم بها المرؤوسون."
+  },
+  {
+    "id": 90,
+    "unit": "الوحدة الثالثة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيُّ قناة توزيع تمثل «النمط التقليدي» لتوزيع السلع الاستهلاكية مثل المناديل الورقية والمياه الغازية؟",
+    "options": [
+      "المنتج ← المستهلك.",
+      "المنتج ← تاجر التجزئة ← المستهلك.",
+      "المنتج ← تاجر الجملة ← تاجر التجزئة ← المستهلك.",
+      "المنتج ← وسيط وكيل ← تاجر جملة ← تاجر تجزئة ← المستهلك."
+    ],
+    "answer": 2,
+    "exp": "ص18: (المنتج ← تاجر الجملة ← تاجر التجزئة ← المستهلك) تمثل النمط التقليدي، ومن أمثلتها المناديل الورقية والمياه الغازية."
+  },
+  {
+    "id": 91,
+    "unit": "الوحدة الثالثة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "متاجر التجزئة الخاصة التي ينشئها المنتج نفسه لبيع منتجاته (مثل أحذية باتا) تندرج تحت قناة:",
+    "options": [
+      "المنتج ← المستهلك مباشرة بلا أي متجر.",
+      "المنتج ← تاجر التجزئة ← المستهلك.",
+      "المنتج ← تاجر جملة ← تاجر تجزئة ← مستهلك.",
+      "البيع بالمزاد العلني."
+    ],
+    "answer": 1,
+    "exp": "ص18 وص8 س187: يمكن للمنتج إنشاء متجر تجزئة خاص به مثل أحذية باتا، وتندرج ضمن قناة (المنتج ← تاجر التجزئة ← المستهلك)."
+  },
+  {
+    "id": 92,
+    "unit": "الوحدة الثالثة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "أيُّ قناة من قنوات التوزيع الاستهلاكية تضم «أربعة وسطاء» وتُعد أكثر المنافذ طولاً وأكثرها مشكلات؟",
+    "options": [
+      "المنتج ← المستهلك.",
+      "المنتج ← تاجر تجزئة ← مستهلك.",
+      "المنتج ← وسيط وكيل ← تاجر تجزئة ← مستهلك.",
+      "المنتج ← وسيط وكيل ← تاجر جملة ← تاجر تجزئة ← المستهلك."
+    ],
+    "answer": 3,
+    "exp": "ص18: هذه هي أطول قنوات التوزيع الاستهلاكية وترتبط بالعديد من المشكلات والاعتبارات الواجب مراعاتها."
+  },
+  {
+    "id": 93,
+    "unit": "الوحدة الثالثة",
+    "type": "تحليلي",
+    "diff": "فخ مركب",
+    "q": "تنتقل ملكية السلعة من المنتج إلى (....) بينما لا تنتقل الملكية إلى (....):",
+    "options": [
+      "الوكلاء — الوسطاء التجار.",
+      "الوسطاء التجار — الوكلاء والسماسرة.",
+      "السماسرة — تجار الجملة.",
+      "وكيل المنتج — متاجر التجزئة."
+    ],
+    "answer": 1,
+    "exp": "ص8 س189 وص19: الوسطاء التجار تنتقل إليهم الملكية، أما الوكلاء والسماسرة فيبيعون لحساب المنتج مقابل عمولة ولا تنتقل إليهم الملكية."
+  },
+  {
+    "id": 94,
+    "unit": "الوحدة الثالثة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "يُعد استخدام الوسطاء بمثابة «تفويض لهم من المنتج ببعض الوظائف التسويقية». هل هذه العبارة صحيحة؟",
+    "options": [
+      "خطأ لأن الوسطاء يستقلون بالكامل دون أي علاقة بالمنتج.",
+      "صحيحة تماماً.",
+      "خطأ لأن المنتج لا يملك أي وظائف تسويقية.",
+      "صحيحة فقط في التوزيع المباشر."
+    ],
+    "answer": 1,
+    "exp": "ص8 س182 (صح): يعد استخدام الوسطاء بمثابة تفويض لهم من المنتج ببعض الوظائف التسويقية."
+  },
+  {
+    "id": 95,
+    "unit": "الوحدة الثالثة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيٌّ مما يلي «ليس» من مزايا استخدام الوسطاء في عملية توزيع السلع للمنتج؟",
+    "options": [
+      "التغلب على النقص في الإمكانيات المادية لدى المنتجين.",
+      "رفع درجة كفاءة أداء المهام التسويقية وتقوية المركز التنافسي.",
+      "توفير الأموال لتوجيهها لاستثمارات أخرى وتلبية رغبات المستهلكين بتشكيلة كبيرة.",
+      "زيادة عدم المرونة في الهيكل التشغيلي للمنتج."
+    ],
+    "answer": 3,
+    "exp": "عدم المرونة هو أحد عيوب «التكامل» وليس من مزايا استخدام الوسطاء (ص13 س58 وص19)."
+  },
+  {
+    "id": 96,
+    "unit": "الوحدة الثالثة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "أين تُصنف العمليات الصناعية بشكل عام؟ وما مثال الصناعة «التجميعية»؟",
+    "options": [
+      "أولية وثانوية — استخراج البترول.",
+      "عمليات كبيرة وصغيرة — الغزل والنسيج.",
+      "مستمرة وتحليلية وتجميعية — صناعة السيارات.",
+      "تحليلية واستخراجية فقط — صناعة الملابس."
+    ],
+    "answer": 2,
+    "exp": "ص12 س53 و54 وص8 س190: تنقسم العمليات الصناعية إلى مستمرة وتحليلية وتجميعية، وصناعة السيارات مثال على الصناعة التجميعية."
+  },
+  {
+    "id": 97,
+    "unit": "الوحدة الثالثة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "يتحقق التوزيع للمستهلكين منفعتين أساسيتين هما:",
+    "options": [
+      "الشكلية والحيازية.",
+      "المكانية والزمانية.",
+      "السعرية والفنية.",
+      "الترويجية والإعلامية."
+    ],
+    "answer": 1,
+    "exp": "ص12 س51: يحقق التوزيع للمستهلكين المنفعتين المكانية والزمانية."
+  },
+  {
+    "id": 98,
+    "unit": "الوحدة الثالثة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيٌّ مما يلي يُعد من أشكال «متاجر التجزئة» الأربعة الشائعة المذكورة في المراجعة؟",
+    "options": [
+      "المتاجر المستقلة، البيع بالبريد، البيع الآلي، التوصيل إلى المنازل.",
+      "السماسرة، وكلاء البيع، شركات المزاد.",
+      "المواد الخام والمعدات الرأسمالية.",
+      "البنوك وشركات التأمين فقط."
+    ],
+    "answer": 0,
+    "exp": "ص19: الأشكال الشائعة لمتاجر التجزئة هي: المتاجر المستقلة، البيع بالبريد، البيع الآلي، والتوصيل إلى المنازل."
+  },
+  {
+    "id": 99,
+    "unit": "الوحدة الثالثة",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب",
+    "q": "«تتميز المتاجر المتخصصة بكبر الحجم دائماً» و«لا يوجد وسيط واحد على الأقل في منفذ المنتج إلى المستهلك».",
+    "options": [
+      "كلاهما صحيح.",
+      "الشق الأول خطأ والثاني صحيح.",
+      "الشق الأول صحيح والثاني خطأ.",
+      "كلاهما خطأ."
+    ],
+    "answer": 3,
+    "exp": "ص8 س179 وس188: قد يكون المتجر المتخصص صغيراً أو كبيراً (ليس كبيراً دائماً)، ومنفذ (المنتج → المستهلك) لا يوجد فيه وسيط واحد على الأقل."
+  },
+  {
+    "id": 100,
+    "unit": "الوحدة الثالثة",
+    "type": "اختيار دقيق",
+    "diff": "فخ مركب",
+    "q": "ما العلاقة بين «زيادة عدد الوسطاء» وبين «السعر والتكاليف»؟",
+    "options": [
+      "تنخفض التكاليف دائماً كلما زاد عدد الوسطاء.",
+      "يرتفع السعر بحسب المنفذ وترتفع التكاليف بزيادة الوسطاء.",
+      "لا توجد أي علاقة بين الوسطاء والسعر.",
+      "السعر ينخفض للصفر عند وجود 4 وسطاء."
+    ],
+    "answer": 1,
+    "exp": "ص8 س192 (صح): يرتفع السعر بحسب المنفذ وترتفع التكاليف بزيادة الوسطاء."
+  },
+  {
+    "id": 101,
+    "unit": "الوحدة الثالثة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "أيُّ عبارة تخص «وكلاء البيع والشراء» تُعد صحيحة وفق تقسيم الوسطاء والوكلاء؟",
+    "options": [
+      "الوسطاء والوكلاء يضمون السماسرة ووكيل الإنتاج ووكيل البيع وشركات البيع بالمزاد.",
+      "لا توجد شركات بيع بالمزاد ضمن الوسطاء.",
+      "السمسار هو نفسه تاجر الجملة الذي يتملك السلعة.",
+      "الوكيل يتقاضى ربحاً فقط ولا يتقاضى عمولة."
+    ],
+    "answer": 0,
+    "exp": "ص19: الوسطاء والوكلاء ينقسمون إلى: (أ) السماسرة، (ب) وكيل الإنتاج، (ج) وكيل البيع، (د) شركات البيع بالمزاد."
+  },
+  {
+    "id": 102,
+    "unit": "الوحدة الثالثة",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "ما الفرق الجوهري بين «أقصر» طرق التوزيع الاستهلاكية و«أفضل» قناة للسلع سريعة التلف؟",
+    "options": [
+      "أقصر قناة هي المنتج ← المستهلك، وللسلع سريعة التلف يُفضَّل التوزيع المباشر أيضاً.",
+      "أقصر قناة هي المنتج ← الجملة، وللسلع سريعة التلف غير المباشر.",
+      "كلاهما يتطلب 3 وسطاء على الأقل.",
+      "لا فرق بين السلع سريعة التلف والمعمرة."
+    ],
+    "answer": 0,
+    "exp": "ص12 س55 و56: (المنتج ← المستهلك) هي أقصر طرق التوزيع الاستهلاكية، وتحتاج السلع سريعة التلف إلى التوزيع المباشر."
+  },
+  {
+    "id": 103,
+    "unit": "الوحدة الثالثة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيٌّ مما يلي يُعد من «الوظائف الخاصة بالانتقال المادي» وليست من وظائف «انتقال الملكية»؟",
+    "options": [
+      "التفاوض.",
+      "إثارة الطلب.",
+      "التخزين والنقل.",
+      "الحصول على بائعين ومشترين."
+    ],
+    "answer": 2,
+    "exp": "ص13 س65: التخزين والنقل من وظائف الانتقال المادي، أما التفاوض وإثارة الطلب وتحديد الاحتياجات فمن وظائف انتقال الملكية."
+  },
+  {
+    "id": 104,
+    "unit": "الوحدة الثالثة",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "متى تظهر «الفجوة الزمنية» بشكل واضح؟",
+    "options": [
+      "في السلع الموسمية.",
+      "في السلع الرقمية فقط.",
+      "عندما يرتفع سعر السلعة.",
+      "عند عدم وجود وكلاء."
+    ],
+    "answer": 0,
+    "exp": "ص8 س174 وص12 س52: تظهر الفجوة الزمنية في السلع التي تُباع بشكل موسمي."
+  },
+  {
+    "id": 105,
+    "unit": "الوحدة الثالثة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "تهدف الجمعيات التعاونية بالدرجة الأولى إلى:",
+    "options": [
+      "تحقيق أعلى هامش ربح ممكن.",
+      "خدمة الأعضاء وليس تحقيق الربح.",
+      "تصدير المواد الخام فقط.",
+      "التحكم في أسعار السوق بالقوة."
+    ],
+    "answer": 1,
+    "exp": "ص8 س178 (صح): تهدف الجمعيات التعاونية بالدرجة الأولى إلى خدمة الأعضاء وليس تحقيق الربح."
+  },
+  {
+    "id": 106,
+    "unit": "الوحدة الثالثة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "«يتضمن عنصر التوزيع تحديد قنوات ومنافذ التوزيع واختيارها». هذا التعريف يعبّر عن أحد عناصر:",
+    "options": [
+      "المزيج الترويجي.",
+      "المزيج التسويقي (المكان/التوزيع).",
+      "اليقظة الذهنية.",
+      "التسويق الفيروسي."
+    ],
+    "answer": 1,
+    "exp": "ص8 س184 (صح): يتضمن عنصر التوزيع تحديد قنوات ومنافذ التوزيع واختيارها."
+  },
+  {
+    "id": 107,
+    "unit": "الوحدة الثالثة",
+    "type": "صح أم خطأ متقدم",
+    "diff": "فخ مركب",
+    "q": "«يلجأ المنتج محدود الإمكانيات إلى التوزيع المباشر» و«يؤدي التكامل إلى زيادة تكاليف التخزين والنقل».",
+    "options": [
+      "العبارة صحيحة بالكامل.",
+      "الشق الأول فقط صحيح.",
+      "الشق الثاني فقط صحيح.",
+      "العبارة خطأ بالكامل."
+    ],
+    "answer": 3,
+    "exp": "الاثنان خطأ: المنتج محدود الإمكانيات يلجأ إلى التوزيع «غير المباشر»، والتكامل يؤدي إلى «تقليل» تكاليف التخزين والنقل."
+  },
+  {
+    "id": 108,
+    "unit": "الوحدة الثالثة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "في تصنيف السلع الاستهلاكية والصناعية: «التكامل» يعني قيام المنشأة بـ:",
+    "options": [
+      "الاستغناء عن جميع العمال.",
+      "وظائف أكثر من مرحلة (دمج العمليات).",
+      "البيع بالآجل فقط.",
+      "العمل في السوق المحلي دون الدولي."
+    ],
+    "answer": 1,
+    "exp": "ص8 س186 (صح): التكامل يعني قيام المنشأة بوظائف أكثر من مرحلة."
+  },
+  {
+    "id": 109,
+    "unit": "الوحدة الرابعة",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب",
+    "q": "يعتمد التسويق بالضجة على الإعلانات التلفزيونية التقليدية فقط ولا يُعد من المفاهيم التسويقية الحديثة.",
+    "options": [
+      "صحيح.",
+      "خطأ — يعتمد على الأساليب التكنولوجية الحديثة والأفكار غير التقليدية.",
+      "صحيح فقط في السلع الزراعية.",
+      "خطأ لأنه يعتمد على البيع الآلي."
+    ],
+    "answer": 1,
+    "exp": "ص2 س24: التسويق بالضجة من المفاهيم الحديثة التي تعتمد على الأساليب التكنولوجية الحديثة والأفكار غير التقليدية وليس الإعلانات التقليدية."
+  },
+  {
+    "id": 110,
+    "unit": "الوحدة الرابعة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "إذا قامت شركة بتشجيع وترويج الكلمة المنطوقة من خلال «حملة معينة» مخطط لها، فإن ذلك يُعد:",
+    "options": [
+      "تسويقاً بالكلمة المنطوقة تلقائياً فقط.",
+      "علاقات عامة تقليدية.",
+      "ترويجاً للمبيعات.",
+      "تسويقاً بالضجة (Buzz Marketing)."
+    ],
+    "answer": 3,
+    "exp": "ص10 س24: الكلمة المنطوقة عفوية، فإذا روّجتها الشركة عبر حملة مخططة تُصبح «تسويقاً بالضجة»."
+  },
+  {
+    "id": 111,
+    "unit": "الوحدة الرابعة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "ما نوعا التسويق بالضجة الرئيسيان؟",
+    "options": [
+      "داخلي وخارجي.",
+      "وجهاً لوجه (فعلي وواقعي) وإلكتروني.",
+      "صناعي واستهلاكي.",
+      "مباشر وحكومي."
+    ],
+    "answer": 1,
+    "exp": "ص2 س27 وص6 س112: ينقسم التسويق بالضجة إلى نوعين أحدهما وجهاً لوجه والآخر إلكتروني."
+  },
+  {
+    "id": 112,
+    "unit": "الوحدة الرابعة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيٌّ مما يلي يُعد من الأدوات الإلكترونية المستخدمة في التسويق بالضجة؟",
+    "options": [
+      "المدونات وغرف الدردشة والبريد الإلكتروني ومواقع التواصل الاجتماعي.",
+      "الهواتف المحمولة والرسائل النصية أيضاً.",
+      "اللافتات الورقية فقط.",
+      "(أ) و(ب) معاً صحيحان."
+    ],
+    "answer": 3,
+    "exp": "ص2 س29 و35 وص6 س106: تشمل الأدوات المدونات، غرف الدردشة، البريد الإلكتروني، التواصل الاجتماعي، والهواتف المحمولة والرسائل النصية."
+  },
+  {
+    "id": 113,
+    "unit": "الوحدة الرابعة",
+    "type": "تحليلي",
+    "diff": "فخ مركب",
+    "q": "«التسويق الفيروسي يعتمد على الروابط الرقمية والفيروسات التي تطلقها الشركة لإحداث حدث، بينما التسويق بالضجة يعتمد على الوسائل المتعددة ويستمر بعد ذلك». التقييم هو:",
+    "options": [
+      "العبارة صحيحة.",
+      "العبارة خطأ لأن الاثنين متطابقان تماماً.",
+      "خطأ لأن الفيروسي لا يستخدم أي روابط رقمية.",
+      "خطأ لأن الضجة لا يستمر بعد إطلاق الحملة."
+    ],
+    "answer": 0,
+    "exp": "ص2 س28 وص6 س108 (صح): الفيروسي يعتمد أساساً على الروابط الرقمية والفيروسات، بينما الضجة يستخدم الوسائل المتعددة ويستمر."
+  },
+  {
+    "id": 114,
+    "unit": "الوحدة الرابعة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "الشخص الذي يسلّم عينات مجانية ويقوم بأنشطة التسويق المباشر ويكون لديه تقدير للعلامة التجارية يُسمى:",
+    "options": [
+      "المصدق.",
+      "الباحث.",
+      "الموزع.",
+      "المؤثر."
+    ],
+    "answer": 2,
+    "exp": "ص10 س25 وص14 س83: «الموزع» يختص بتسليم العينات المجانية وتنفيذ أنشطة التسويق المباشر."
+  },
+  {
+    "id": 115,
+    "unit": "الوحدة الرابعة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيُّ عبارة تخص «اتصالات الكلمة المنطوقة» و«حملات الضجة» تُعد صحيحة؟",
+    "options": [
+      "اتصالات الكلمة المنطوقة عشوائية وعفوية بطبيعتها.",
+      "الهدف من حملات الضجة جعل المحادثات تبدو بشكل تلقائي وطبيعي رغم التخطيط لها.",
+      "التسويق بالضجة ليس هو تنشيط المبيعات في حد ذاته.",
+      "جميع العبارات السابقة صحيحة."
+    ],
+    "answer": 3,
+    "exp": "وردت الثلاث عبارات نصاً في ص6 س110 و111 و118 وجميعها صحيحة."
+  },
+  {
+    "id": 116,
+    "unit": "الوحدة الرابعة",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب",
+    "q": "من السهل السيطرة الكاملة على عملية بدء الانتشار في استراتيجية زرع الفكرة.",
+    "options": [
+      "صحيح تماماً.",
+      "خطأ — من الصعب السيطرة على عملية بدء الانتشار.",
+      "صحيح فقط عند استخدام البريد الإلكتروني.",
+      "صحيح عند رشوة المدونين."
+    ],
+    "answer": 1,
+    "exp": "ص6 س117 (خطأ): من الصعب السيطرة على عملية بدء الانتشار في استراتيجية زرع الفكرة."
+  },
+  {
+    "id": 117,
+    "unit": "الوحدة الرابعة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "ماذا يحدث للإنفاق على التسويق بالضجة دولياً وفق المراجعة؟ وهل تتخلى المنظمات تماماً عن الإعلان التقليدي؟",
+    "options": [
+      "الإنفاق موحد عند مليون دولار لكل الدول، وتُلغى الإعلانات التقليدية.",
+      "الإنفاق يختلف من دولة لأخرى، ولا تتخلى المنظمات تماماً عن الإعلان التقليدي بمجرد ظهور وسائل التواصل.",
+      "الإنفاق يساوي صفراً، ولا توجد إعلانات تقليدية.",
+      "الشركات الناشئة تتجنب التواصل الاجتماعي بسبب ارتفاع تكلفته."
+    ],
+    "answer": 1,
+    "exp": "ص6 س109 و121 و122: الإنفاق يختلف من دولة لأخرى، ولا تتخلى المنظمات تماماً عن الإعلان التقليدي، والشركات الناشئة تلجأ للتواصل الاجتماعي بسبب قلة مواردها المالية."
+  },
+  {
+    "id": 118,
+    "unit": "الوحدة الرابعة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "ما «الهدف المطلق» من الاستراتيجية المتعلقة بالأفراد في حملات الضجة؟",
+    "options": [
+      "تقديم خصومات مؤقتة فقط.",
+      "تحويلهم إلى مستهلكين يشترون السلعة ثم تطوير ولاء للعلامة التجارية لديهم.",
+      "تقليل المحادثات حول المنتج.",
+      "إخفاء معلومات المنتج عنهم."
+    ],
+    "answer": 1,
+    "exp": "ص6 س119 (صح): الهدف المطلق هو تحويلهم لمستهلكين ثم تطوير ولاء للعلامة التجارية لديهم."
+  },
+  {
+    "id": 119,
+    "unit": "الوحدة الرابعة",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "لماذا تلجأ معظم الشركات إلى وكالات التسويق بالضجة؟",
+    "options": [
+      "لأن تلك الوكالات تمتلك قاعدة بيانات لشباب المستعدين لإحداث إثارة حول المنتج.",
+      "لأنها تمنع أي تواصل إلكتروني.",
+      "لأنها توقف المبيعات في السوق.",
+      "لأنها تستبدل المنتج بخدمة."
+    ],
+    "answer": 0,
+    "exp": "ص6 س116 (صح): تلجأ الشركات لوكالات الضجة لأنها تمتلك قاعدة بيانات لشباب المستعدين لإحداث إثارة حول المنتج."
+  },
+  {
+    "id": 120,
+    "unit": "الوحدة الرابعة",
+    "type": "صح أم خطأ متقدم",
+    "diff": "فخ مركب",
+    "q": "يجب على المنظمات عند الاعتماد على الإعلان بالضجة بناء علاقات مع العملاء مبنية على الصدق والشفافية، وأن ترجع للجمهور بالحديث عن منتجاتها بصورة طبيعية أثناء الحملة.",
+    "options": [
+      "العبارة صحيحة بالكامل.",
+      "الشق الأول فقط صحيح.",
+      "الشق الثاني فقط صحيح.",
+      "العبارة خطأ بالكامل."
+    ],
+    "answer": 0,
+    "exp": "ص2 س34 وص6 س104: كلا الشقين صحيح تماماً."
+  },
+  {
+    "id": 121,
+    "unit": "الوحدة الرابعة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيٌّ مما يلي يُعد «ممارسة غير أخلاقية» في التسويق بالضجة؟",
+    "options": [
+      "تشجيع العملاء على مشاركة تجاربهم الحقيقية.",
+      "تقديم عينات مجانية لتجربة المنتج الجديد.",
+      "إنشاء مدونات مزيفة للتأثير على آراء العملاء بشكل مضلل.",
+      "قياس مدى تفاعل الجمهور مع الحملة."
+    ],
+    "answer": 2,
+    "exp": "ص15 س86: إنشاء مدونات مزيفة للتأثير على آراء العملاء بشكل مضلل ممارسة غير أخلاقية."
+  },
+  {
+    "id": 122,
+    "unit": "الوحدة الرابعة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "ما «الموقف الدقيق» من العبارة: «يُعد التسويق بالضجة على حدث يتم أثناء عملية الاتصال ويكون متعدد الأبعاد يتضمن إرسال رسائل مقنعة إلى المستهدفين»؟",
+    "options": [
+      "عبارة صحيحة.",
+      "عبارة خطأ لأنه أحادي البعد.",
+      "عبارة خطأ لأنه لا يرسل رسائل.",
+      "عبارة خطأ لأنه يخص البيع الشخصي فقط."
+    ],
+    "answer": 0,
+    "exp": "ص6 س105 (صح): يركز التسويق بالضجة على حدث يتم أثناء الاتصال المتعدد الأبعاد بإرسال رسائل مقنعة."
+  },
+  {
+    "id": 123,
+    "unit": "الوحدة الرابعة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "ما العنصر الأساسي لنجاح حملة التسويق بالضجة؟",
+    "options": [
+      "تخفيض أسعار المنتج بنسبة 80%.",
+      "زيادة ميزانية الإعلان التلفزيوني.",
+      "تحديد الأشخاص المؤثرين.",
+      "الاعتماد على الصحف الورقية فقط."
+    ],
+    "answer": 2,
+    "exp": "ص2 س31 وص11 س28: اختيار وتحديد الأشخاص المؤثرين هو العنصر الأساسي لنجاح حملة التسويق بالضجة."
+  },
+  {
+    "id": 124,
+    "unit": "الوحدة الخامسة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "ما المقصود بـ«تقنيات الواقع الرقمي»؟ وفيمَ تختلف أنواعها (VR, AR, MR)؟",
+    "options": [
+      "تقنيات لتخزين البيانات فقط.",
+      "مجموعة تقنيات تدمج بين العالم الحقيقي والافتراضي بدرجات متفاوتة؛ وتختلف في درجة التفاعل ومستوى الجاذبية وطبيعة التجربة.",
+      "تقنيات تُستخدم في الإعلانات المطبوعة فقط.",
+      "تقنيات تلغي البيئة الواقعية وتقلل التفاعل."
+    ],
+    "answer": 1,
+    "exp": "ص21: تقنيات الواقع الرقمي تدمج العالم الحقيقي والافتراضي بدرجات متفاوتة، وتختلف في: درجة التفاعل، مستوى الجاذبية، وطبيعة التجربة."
+  },
+  {
+    "id": 125,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيٌّ مما يلي يُعد من «أهمية تقنيات الواقع الرقمي في التسويق والتجارة الإلكترونية»؟",
+    "options": [
+      "منع العميل من الاطلاع على المنتجات.",
+      "تحسين تجربة العميل بتجربة المنتج افتراضياً قبل الشراء وزيادة معدل التحويل والمبيعات.",
+      "إلغاء جميع قنوات التسويق التقليدية.",
+      "تقليل المعلومات المتاحة عن المنتج."
+    ],
+    "answer": 1,
+    "exp": "ص21: أهميتها تشمل تجربة المنتج افتراضياً قبل الشراء، زيادة معدل التحويل والمبيعات، التسويق التفاعلي، تميز العلامات، والتعلم في بيئات آمنة."
+  },
+  {
+    "id": 126,
+    "unit": "الوحدة الخامسة",
+    "type": "صح أم خطأ متقدم",
+    "diff": "فخ مركب",
+    "q": "«تقتصر تقنيات الواقع الرقمي على الواقع الافتراضي فقط» و«تضعف تقنيات الواقع الرقمي فاعلية التواصل والتعلم».",
+    "options": [
+      "العبارة صحيحة بالكامل.",
+      "الشق الأول فقط صحيح.",
+      "الشق الثاني فقط صحيح.",
+      "العبارة خطأ بالكامل."
+    ],
+    "answer": 3,
+    "exp": "ص7 س155 و159: كلاهما خطأ؛ الواقع الرقمي يشمل VR وAR وMR (الممتد XR)، وتقنياته تزيد فاعلية التواصل والتعلم."
+  },
+  {
+    "id": 127,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "من خلال أيِّ أداة يتحقق «الانغماس الكامل» في الواقع الافتراضي (VR)؟",
+    "options": [
+      "الشاشات العادية فقط.",
+      "السماعات فقط.",
+      "نظارات الواقع الافتراضي (VR).",
+      "الصحف المطبوعة."
+    ],
+    "answer": 2,
+    "exp": "ص3 س40 وص12 س44: يتحقق الانغماس الكامل عبر نظارات VR (والقفازات أو البدلات الحسية أحياناً)."
+  },
+  {
+    "id": 128,
+    "unit": "الوحدة الخامسة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "يشير «البُعد الحسي» في الواقع الافتراضي إلى:",
+    "options": [
+      "القدرة على التنقل بحرية داخل البيئة.",
+      "تحفيز الحواس البشرية المختلفة مثل البصر والسمع واللمس وأحياناً الشم والتذوق.",
+      "الاستجابة الفورية للنظام.",
+      "التفاعل مع مستخدمين آخرين."
+    ],
+    "answer": 1,
+    "exp": "ص22: البُعد الحسي يتعلق بقدرة النظام على تحفيز الحواس البشرية المختلفة."
+  },
+  {
+    "id": 129,
+    "unit": "الوحدة الخامسة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "ما البُعد الذي يُعرَّف بأنه «مدى انغماس المستخدم الكامل في البيئة الافتراضية لدرجة يشعر أنه مفصول عن العالم الحقيقي»؟",
+    "options": [
+      "بُعد الواقعية.",
+      "بُعد الاندماج (الانغماس).",
+      "بُعد الحرية الحركية.",
+      "البُعد الاجتماعي."
+    ],
+    "answer": 1,
+    "exp": "ص22 وص7 س164: الانغماس بُعد يقيس مدى اندماج المستخدم في البيئة الافتراضية وشعوره بالانفصال عن الواقع."
+  },
+  {
+    "id": 130,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "يشير بُعد «الحرية الحركية» في الواقع الافتراضي إلى:",
+    "options": [
+      "جودة التصميم ثلاثي الأبعاد فقط.",
+      "قدرة المستخدم على التنقل بحرية داخل البيئة والتحكم في موقعه واتجاه حركته.",
+      "التفاعل مع الأصدقاء فقط.",
+      "الشعور بالجوع أو العطش."
+    ],
+    "answer": 1,
+    "exp": "ص3 س43 وص12 س46 وص22: الحرية الحركية تتعلق بالتنقل داخل البيئة والتحكم في الموقع واتجاه الحركة."
+  },
+  {
+    "id": 131,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "ما أهم عنصر في بُعد «الواقعية» بالواقع الافتراضي؟",
+    "options": [
+      "رخص سعر الجهاز.",
+      "جودة التصميم ثلاثي الأبعاد.",
+      "عدم وجود أي أصوات.",
+      "بطء سرعة الاستجابة."
+    ],
+    "answer": 1,
+    "exp": "ص22: بُعد الواقعية يشير لتشابه البيئة مع الواقع شكلاً وصوتاً وحركة، ومن أهم عناصره جودة التصميم ثلاثي الأبعاد."
+  },
+  {
+    "id": 132,
+    "unit": "الوحدة الخامسة",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "عندما يتفاعل عدد من العملاء مع بعضهم البعض داخل متجر افتراضي (بشر حقيقيون أو شخصيات ذكية)، فإن ذلك يرتبط بـ:",
+    "options": [
+      "بُعد التشاركية أو الاجتماعي.",
+      "بُعد التخزين.",
+      "بُعد الحداثة.",
+      "بُعد عدم التفاعل."
+    ],
+    "answer": 0,
+    "exp": "ص15 س88 وص22: التفاعل مع مستخدمين آخرين داخل نفس البيئة الافتراضية هو «البُعد التشاركي/الاجتماعي»."
+  },
+  {
+    "id": 133,
+    "unit": "الوحدة الخامسة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "البُعد الذي يجعل المستخدم «لا يتذكر فقط ما شاهده، بل ما شعر به في البيئة الافتراضية» هو:",
+    "options": [
+      "البُعد الزمني.",
+      "بُعد الإدراك المعرفي والانفعالي.",
+      "بُعد الاتساع.",
+      "بُعد السكون."
+    ],
+    "answer": 1,
+    "exp": "ص22: بُعد الإدراك المعرفي والانفعالي يشير لانخراط عقل المستخدم ومشاعره."
+  },
+  {
+    "id": 134,
+    "unit": "الوحدة الخامسة",
+    "type": "صح أم خطأ متقدم",
+    "diff": "فخ مركب",
+    "q": "«تقتصر التفاعلية في الواقع الافتراضي على إنشاء الصور دون القدرة على التأثير في عناصر البيئة» و«لا يتيح الواقع الافتراضي التفاعلي التفاعل مع مستخدمين آخرين».",
+    "options": [
+      "العبارة صحيحة.",
+      "الشق الأول فقط صحيح.",
+      "الشق الثاني فقط صحيح.",
+      "العبارة خطأ بالكامل."
+    ],
+    "answer": 3,
+    "exp": "ص3 س41 وص7 س150: كلاهما خطأ؛ فالتفاعلية تعني التحكم والتأثير والحصول على ردود فورية، والواقع الافتراضي التفاعلي يتيح التفاعل مع مستخدمين آخرين."
+  },
+  {
+    "id": 135,
+    "unit": "الوحدة الخامسة",
+    "type": "حقائق وتواريخ",
+    "diff": "صعب",
+    "q": "من صاحب أحد أشهر تعريفات الواقع المعزز عام 2001؟",
+    "options": [
+      "توم كاردن.",
+      "أزوما (Azuma).",
+      "لسونر لاند.",
+      "تشارلز باباج."
+    ],
+    "answer": 1,
+    "exp": "ص7 س146 (صح): يُعد تعريف الواقع المعزز الذي قدّمه Azuma سنة 2001 من أشهر تعريفات الواقع المعزز."
+  },
+  {
+    "id": 136,
+    "unit": "الوحدة الخامسة",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب",
+    "q": "«يستبدل الواقع المعزز العالم الحقيقي بالكامل ببيئة افتراضية» و«الواقع المعزز لا يمكن استخدامه في تجربة قطعة أثاث داخل الغرفة».",
+    "options": [
+      "العبارة صحيحة.",
+      "الشق الأول فقط صحيح.",
+      "الشق الثاني فقط صحيح.",
+      "العبارة خطأ بالكامل."
+    ],
+    "answer": 3,
+    "exp": "ص3 س45 وص7 س161: كلاهما خطأ؛ الذي يستبدل الواقع بالكامل هو VR، أما AR فيضيف عناصر رقمية للواقع الحقيقي كالأثاث أو أحذية نايكي."
+  },
+  {
+    "id": 137,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيٌّ مما يلي يُعد من «الأبعاد/الخصائص الرئيسية الثلاثة» لتقنية الواقع المعزز (AR)؟",
+    "options": [
+      "السعر والجودة والتوزيع.",
+      "التفاعلية، والوضوح البصري أو الحيوية، والحداثة.",
+      "الوضوح وسرعة التكلفة.",
+      "الانغماس الكلي فقط."
+    ],
+    "answer": 1,
+    "exp": "ص8 س165 وص12 س49 وص25: أبعاد الواقع المعزز الثلاثة هي: التفاعلية، الوضوح البصري أو الحيوية، والحداثة."
+  },
+  {
+    "id": 138,
+    "unit": "الوحدة الخامسة",
+    "type": "تحليلي",
+    "diff": "صعب",
+    "q": "«الواقع المختلط (MR) يفصل تماماً بين الكائنات الحقيقية والافتراضية ولا يتيح جمع البيانات الدقيقة عن تفاعل المستخدم». ما الحكم؟",
+    "options": [
+      "صحيح.",
+      "خطأ — يجمع بينهما ويسمح بالتفاعل في الوقت الحقيقي ويتيح جمع البيانات الدقيقة عن التفاعل.",
+      "الشق الأول فقط صحيح.",
+      "الشق الثاني فقط صحيح."
+    ],
+    "answer": 1,
+    "exp": "ص8 س169 و171: الواقع المختلط يجمع بين الحقيقي والافتراضي في الوقت الحقيقي ويتيح جمع البيانات الدقيقة عن تفاعل المستخدم."
+  },
+  {
+    "id": 139,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "فخ مركب",
+    "q": "«تجربة الأثاث في المنزل عبر إسقاط العنصر الرقمي في الواقع الحقيقي» يُعد مثالاً على:",
+    "options": [
+      "الواقع المختلط حصراً.",
+      "الواقع المعزز (AR).",
+      "الواقع الافتراضي الكامل (VR).",
+      "الإعلان المطبوع."
+    ],
+    "answer": 1,
+    "exp": "ص8 س167 (خطأ عند نسبه للمختلط): إسقاط قطعة أثاث افتراضية في المنزل قبل الشراء هو تطبيق للواقع المعزز (AR)."
+  },
+  {
+    "id": 140,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "يؤدي استخدام تقنيات الواقع الرقمي إلى زيادة المبيعات أياً كانت جودة التجربة المقدمة للعميل. ما التقييم؟",
+    "options": [
+      "صحيح دائماً.",
+      "خطأ — المبيعات تعتمد على جودة التجربة المقدمة للعميل.",
+      "صحيح في الملابس فقط.",
+      "صحيح في الأثاث فقط."
+    ],
+    "answer": 1,
+    "exp": "ص3 س53 (خطأ): زيادة المبيعات تعتمد على جودة التجربة المقدمة للعميل."
+  },
+  {
+    "id": 141,
+    "unit": "الوحدة الخامسة",
+    "type": "صح أم خطأ متقدم",
+    "diff": "صعب",
+    "q": "يعتبر العميل «متلقياً سلبياً» للمحتوى في التسويق القائم على الواقع الممتد.",
+    "options": [
+      "صحيح.",
+      "خطأ — العميل مشارك وتفاعلي ونشط.",
+      "صحيح في الواقع المعزز الديناميكي فقط.",
+      "صحيح في الواقع المختلط فقط."
+    ],
+    "answer": 1,
+    "exp": "ص7 س149 (خطأ): العميل ليس متلقياً سلبياً في التسويق القائم على الواقع الممتد."
+  },
+  {
+    "id": 142,
+    "unit": "الوحدة الخامسة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "في تجربة العلامة الافتراضية، ما البُعد الذي يشير إلى «المشاعر والانفعالات مثل المتعة والحماس والرضا والإعجاب»؟",
+    "options": [
+      "البُعد الحسي.",
+      "البُعد العاطفي.",
+      "البُعد المعرفي/الفكري.",
+      "البُعد السلوكي."
+    ],
+    "answer": 1,
+    "exp": "ص26: البُعد العاطفي يخص المشاعر والانفعالات المتولدة لدى العميل أثناء التفاعل."
+  },
+  {
+    "id": 143,
+    "unit": "الوحدة الخامسة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "في تجربة العلامة الافتراضية، أيُّ بُعد يشير إلى «السلوكيات التي يظهرها العميل أثناء تفاعله»، وأيُّ بُعد يعزز «التواصل بين العملاء والعلامة»؟",
+    "options": [
+      "السلوكي — الاجتماعي.",
+      "الحسي — العاطفي.",
+      "المعرفي — السلوكي.",
+      "العاطفي — المعرفي."
+    ],
+    "answer": 0,
+    "exp": "ص26: السلوكي = السلوكيات أثناء التفاعل. الاجتماعي = تعزيز التفاعل والتواصل بين العملاء والعلامة وبين العملاء وبعضهم."
+  },
+  {
+    "id": 144,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "أيٌّ مما يلي يُعد من أبعاد «تجربة التدفق (Flow Experience)» ويعني «حصول العميل على استجابة فورية وواضحة تمكنه من تقييم مدى تقدمه»؟",
+    "options": [
+      "فقدان الوعي بالذات.",
+      "تغير إدراك الوقت.",
+      "التغذية الراجعة الواضحة.",
+      "وضوح الأهداف فقط."
+    ],
+    "answer": 2,
+    "exp": "ص27: البُعد الرابع من أبعاد تجربة التدفق هو «التغذية الراجعة الواضحة»."
+  },
+  {
+    "id": 145,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "عندما تصبح أفعال العميل «تلقائية وسلسة» أثناء الاندماج في التجربة، فإن هذا يمثل بُعد:",
+    "options": [
+      "اندماج الفعل والوعي.",
+      "التجربة الذاتية الممتعة.",
+      "عدم إصدار الأحكام.",
+      "الوصف."
+    ],
+    "answer": 0,
+    "exp": "ص27: البُعد الثاني من تجربة التدفق هو «اندماج الفعل والوعي» بحيث تصبح الأفعال تلقائية وسلسة."
+  },
+  {
+    "id": 146,
+    "unit": "الوحدة الخامسة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "في «تجربة التدفق»، ماذا يُقصد بـ«فقدان الوعي بالذات» و«التجربة الذاتية الممتعة»؟",
+    "options": [
+      "فقدان الوعي بالذات: النوم أثناء التسوق.",
+      "فقدان الوعي بالذات: عدم انشغال العميل بذاته أثناء التفاعل؛ والتجربة الذاتية الممتعة: استمداد المتعة والإشباع من التجربة نفسها.",
+      "كلاهما يشير لارتفاع سعر المنتج.",
+      "كلاهما يرتبط ببطء النظام."
+    ],
+    "answer": 1,
+    "exp": "ص27: هذان هما البعدان السابع والتاسع من أبعاد تجربة التدفق التسعة."
+  },
+  {
+    "id": 147,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "ما تعريف «اليقظة الذهنية (Mindfulness)» كما ورد في المراجعة؟",
+    "options": [
+      "القدرة على حفظ الأسعار فقط.",
+      "سمة شخصية تعكس ميل الفرد إلى الحفاظ على انتباهه ووعيه بالخبرات الجارية في اللحظة الراهنة خلال حياته اليومية.",
+      "نوع من أنواع الإعلانات التلفزيونية.",
+      "الانغماس في الماضي والمستقبل بعيداً عن الحاضر."
+    ],
+    "answer": 1,
+    "exp": "ص27: اليقظة الذهنية (آثار تحكمية معدلة) تعكس الحفاظ على الانتباه والوعي بالخبرات الجارية في اللحظة الراهنة."
+  },
+  {
+    "id": 148,
+    "unit": "الوحدة الخامسة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "في أبعاد اليقظة الذهنية: «القدرة على التعرف على الخبرات الداخلية والتعبير عنها لفظياً بدقة» تمثل بُعد:",
+    "options": [
+      "الملاحظة.",
+      "الوصف.",
+      "التصرف بوعي.",
+      "عدم إصدار الأحكام."
+    ],
+    "answer": 1,
+    "exp": "ص28: الوصف = التعرف على الخبرات الداخلية والتعبير عنها لفظياً بدقة. الملاحظة = توجيه الانتباه بوعي للخبرات الداخلية والخارجية."
+  },
+  {
+    "id": 149,
+    "unit": "الوحدة الخامسة",
+    "type": "تمييز مفاهيم",
+    "diff": "صعب",
+    "q": "أيُّ بُعد من أبعاد اليقظة الذهنية يعني «تبني موقف متقبل وغير تقييمي تجاه الخبرات الداخلية»؟",
+    "options": [
+      "الوصف.",
+      "عدم إصدار الأحكام على الخبرة.",
+      "التصرف بوعي.",
+      "الملاحظة."
+    ],
+    "answer": 1,
+    "exp": "ص28: البُعد الرابع من اليقظة الذهنية هو «عدم إصدار الأحكام على الخبرة»."
+  },
+  {
+    "id": 150,
+    "unit": "الوحدة الخامسة",
+    "type": "اختيار دقيق",
+    "diff": "صعب",
+    "q": "في بُعد «التصرف بوعي» ضمن اليقظة الذهنية، يقوم الفرد بـ:",
+    "options": [
+      "توجيه انتباهه الكامل إلى النشاط الذي يؤديه في اللحظة الراهنة بإدراك لما يقوم به.",
+      "الانجراف وراء كل فكرة وانفعال.",
+      "تقييم الآخرين بشكل سلبي.",
+      "تجاهل اللحظة الراهنة."
+    ],
+    "answer": 0,
+    "exp": "ص28: التصرف بوعي = توجيه الانتباه الكامل للنشاط الذي يؤديه في اللحظة الراهنة بحيث يتصرف بوعي وإدراك."
+  }
+];
+
+const KEYS_AR = ["أ", "ب", "ج", "د"];
+
+// State
+let state = {
+  mode: "training",
+  unitFilter: "ALL",
+  questions: [],
+  current: 0,
+  answers: {},      // q.id -> selectedIdx (in displayed options)
+  flagged: {},      // q.id -> bool
+  streak: 0,
+  timerSec: 45 * 60,
+  timerId: null,
+  paused: false,
+  finished: false,
+  soundOn: true
+};
+
+// Audio helper (Web Audio API — zero external files)
+let audioCtx = null;
+function playBeep(type) {
+  if (!state.soundOn) return;
+  try {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    const now = audioCtx.currentTime;
+    if (type === "ok") {
+      osc.frequency.setValueAtTime(520, now);
+      osc.frequency.exponentialRampToValueAtTime(780, now + 0.12);
+      gain.gain.setValueAtTime(0.08, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
+      osc.start(now); osc.stop(now + 0.22);
+    } else if (type === "err") {
+      osc.type = "sawtooth";
+      osc.frequency.setValueAtTime(240, now);
+      osc.frequency.exponentialRampToValueAtTime(160, now + 0.18);
+      gain.gain.setValueAtTime(0.05, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+      osc.start(now); osc.stop(now + 0.24);
+    } else {
+      osc.frequency.setValueAtTime(420, now);
+      gain.gain.setValueAtTime(0.04, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.08);
+      osc.start(now); osc.stop(now + 0.08);
+    }
+  } catch (e) {}
+}
+
+function showToast(msg) {
+  const old = document.querySelector(".toast");
+  if (old) old.remove();
+  const el = document.createElement("div");
+  el.className = "toast";
+  el.textContent = msg;
+  document.body.appendChild(el);
+  setTimeout(() => el.remove(), 2200);
+}
+
+function shuffleArr(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+}
+
+// DOM refs
+const screenStart = document.getElementById("screenStart");
+const screenExam = document.getElementById("screenExam");
+const screenResult = document.getElementById("screenResult");
+const btnGrid = document.getElementById("btnGrid");
+const btnTheme = document.getElementById("btnTheme");
+const btnSound = document.getElementById("btnSound");
+const navModal = document.getElementById("navModal");
+const confirmModal = document.getElementById("confirmModal");
+
+// Theme & Sound
+btnTheme.addEventListener("click", () => {
+  document.body.classList.toggle("light");
+  btnTheme.textContent = document.body.classList.contains("light") ? "الوضع الليلي" : "الوضع النهاري";
+});
+
+btnSound.addEventListener("click", () => {
+  state.soundOn = !state.soundOn;
+  btnSound.textContent = state.soundOn ? "الصوت: تشغيل" : "الصوت: كتم";
+  playBeep("tap");
+});
+
+// Mode radio UI
+document.querySelectorAll('input[name="examMode"]').forEach(r => {
+  r.addEventListener("change", () => {
+    document.getElementById("modeTrainingLabel").classList.toggle("active", r.value === "training" && r.checked);
+    document.getElementById("modeExamLabel").classList.toggle("active", r.value === "exam" && r.checked);
+  });
+});
+
+function buildExamSet(sourceList, shuffleQ, shuffleO) {
+  let list = sourceList.map(q => {
+    const indexedOpts = q.options.map((txt, idx) => ({ txt, isCorrect: idx === q.answer }));
+    const finalOpts = shuffleO ? shuffleArr(indexedOpts) : indexedOpts;
+    const newAns = finalOpts.findIndex(o => o.isCorrect);
+    return {
+      ...q,
+      options: finalOpts.map(o => o.txt),
+      answer: newAns
+    };
+  });
+  return shuffleQ ? shuffleArr(list) : list;
+}
+
+function startExam(customList) {
+  if (state.timerId) { clearInterval(state.timerId); state.timerId = null; }
+  const modeRadio = document.querySelector('input[name="examMode"]:checked');
+  state.mode = customList ? "training" : (modeRadio ? modeRadio.value : "training");
+  state.unitFilter = document.getElementById("unitSelect").value;
+  const shuffleQ = document.getElementById("chkShuffleQ").checked;
+  const shuffleO = document.getElementById("chkShuffleO").checked;
+
+  const maxCount = parseInt(document.getElementById("countSelect").value, 10) || 150;
+  let base = customList
+    ? customList
+    : (state.unitFilter === "ALL" ? QUESTIONS : QUESTIONS.filter(q => q.unit === state.unitFilter));
+
+  let built = buildExamSet(base, shuffleQ, shuffleO);
+  if (!customList && built.length > maxCount) built = built.slice(0, maxCount);
+  state.questions = built;
+  state.current = 0;
+  state.answers = {};
+  state.flagged = {};
+  state.streak = 0;
+  state.paused = false;
+  state.finished = false;
+  state.timerSec = state.questions.length >= 150 ? 90 * 60 : Math.max(10, Math.round(state.questions.length * 0.65)) * 60;
+
+  screenStart.classList.add("hidden");
+  screenResult.classList.add("hidden");
+  screenExam.classList.remove("hidden");
+  btnGrid.classList.remove("hidden");
+  document.getElementById("hudStreak").classList.toggle("hidden", state.mode !== "training");
+  document.getElementById("btnFinishTop").classList.toggle("hidden", state.mode !== "exam");
+  document.getElementById("btnPause").textContent = "إيقاف مؤقت";
+
+  startTimer();
+  renderQuestion();
+  saveProgress();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function startTimer() {
+  if (state.timerId) clearInterval(state.timerId);
+  const el = document.getElementById("hudTimer");
+  const tick = () => {
+    if (state.paused || state.finished) return;
+    el.textContent = formatTime(state.timerSec);
+    el.classList.toggle("danger", state.timerSec <= 120);
+    if (state.timerSec <= 0) {
+      clearInterval(state.timerId);
+      showToast("انتهى الوقت! تم تسليم الامتحان تلقائياً.");
+      finishExam();
+      return;
+    }
+    state.timerSec--;
+  };
+  el.textContent = formatTime(state.timerSec);
+  el.classList.remove("danger");
+  state.timerId = setInterval(tick, 1000);
+}
+
+function renderQuestion() {
+  const q = state.questions[state.current];
+  const total = state.questions.length;
+  const answeredCount = Object.keys(state.answers).length;
+  const selected = state.answers[q.id];
+  const isAnswered = selected !== undefined;
+
+  document.getElementById("hudProgress").textContent = `سؤال ${state.current + 1} من ${total}`;
+  document.getElementById("hudAnswered").textContent = `تمت الإجابة: ${answeredCount}`;
+  document.getElementById("hudStreak").textContent = `سلسلة: ${state.streak}`;
+  document.getElementById("progressFill").style.width = `${((state.current + 1) / total) * 100}%`;
+
+  document.getElementById("qUnit").textContent = q.unit;
+  document.getElementById("qType").textContent = q.type;
+  document.getElementById("qDiff").textContent = q.diff;
+  document.getElementById("qText").textContent = `${state.current + 1}. ${q.q}`;
+
+  const flagBtn = document.getElementById("btnFlag");
+  const isFlagged = !!state.flagged[q.id];
+  flagBtn.classList.toggle("flagged", isFlagged);
+  flagBtn.textContent = isFlagged ? "معلّم للمراجعة" : "تعليم للمراجعة";
+
+  const list = document.getElementById("optionsList");
+  list.innerHTML = "";
+  q.options.forEach((optTxt, idx) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "option-btn";
+
+    if (state.mode === "training" && isAnswered) {
+      btn.disabled = true;
+      if (idx === q.answer) btn.classList.add("correct");
+      else if (idx === selected && selected !== q.answer) btn.classList.add("wrong");
+    } else if (selected === idx) {
+      btn.classList.add("selected");
+    }
+
+    const k = document.createElement("span");
+    k.className = "opt-key";
+    k.textContent = KEYS_AR[idx] || String(idx + 1);
+
+    const t = document.createElement("span");
+    t.textContent = optTxt;
+
+    btn.appendChild(k);
+    btn.appendChild(t);
+    btn.addEventListener("click", () => selectOption(idx));
+    list.appendChild(btn);
+  });
+
+  const expBox = document.getElementById("expBox");
+  if (state.mode === "training" && isAnswered) {
+    const ok = selected === q.answer;
+    expBox.className = `explanation-box ${ok ? "is-ok" : "is-err"}`;
+    expBox.innerHTML = `
+      <div class="explanation-title">${ok ? "إجابة صحيحة! أحسنت" : "إجابة خاطئة — الإجابة الصحيحة هي: (" + KEYS_AR[q.answer] + ")"}</div>
+      <div>${q.exp}</div>
+    `;
+  } else {
+    expBox.className = "explanation-box hidden";
+    expBox.innerHTML = "";
+  }
+
+  document.getElementById("btnPrev").disabled = state.current === 0;
+  const nextBtn = document.getElementById("btnNext");
+  nextBtn.textContent = state.current === total - 1 ? "تسليم الامتحان" : "التالي";
+}
+
+function selectOption(idx) {
+  if (state.paused || state.finished) return;
+  const q = state.questions[state.current];
+  if (state.mode === "training" && state.answers[q.id] !== undefined) return;
+
+  state.answers[q.id] = idx;
+  if (state.mode === "training") {
+    if (idx === q.answer) {
+      state.streak++;
+      playBeep("ok");
+    } else {
+      state.streak = 0;
+      playBeep("err");
+    }
+  } else {
+    playBeep("tap");
+  }
+  renderQuestion();
+  saveProgress();
+}
+
+function openConfirmFinish() {
+  const answered = Object.keys(state.answers).length;
+  const total = state.questions.length;
+  const rem = total - answered;
+  document.getElementById("confirmText").textContent =
+    rem > 0
+      ? `أجبت عن ${answered} من أصل ${total} سؤالاً، وتبقى ${rem} سؤالاً بدون إجابة. هل تريد التسليم الآن؟`
+      : `أجبت عن جميع الأسئلة (${total} / ${total}). هل أنت مستعد لعرض النتيجة والتحليل؟`;
+  confirmModal.classList.remove("hidden");
+}
+
+function finishExam() {
+  state.finished = true;
+  try { localStorage.removeItem(SAVE_KEY); } catch (e) {}
+  if (state.timerId) { clearInterval(state.timerId); state.timerId = null; }
+  navModal.classList.add("hidden");
+  confirmModal.classList.add("hidden");
+  screenExam.classList.add("hidden");
+  btnGrid.classList.add("hidden");
+  screenResult.classList.remove("hidden");
+
+  const total = state.questions.length;
+  let correct = 0;
+  const unitStats = {};
+  const wrongList = [];
+
+  state.questions.forEach(q => {
+    if (!unitStats[q.unit]) unitStats[q.unit] = { total: 0, correct: 0 };
+    unitStats[q.unit].total++;
+    const ans = state.answers[q.id];
+    if (ans === q.answer) {
+      correct++;
+      unitStats[q.unit].correct++;
+    } else {
+      wrongList.push(q);
+    }
+  });
+
+  const pct = total > 0 ? Math.round((correct / total) * 100) : 0;
+  const deg = Math.round((pct / 100) * 360);
+  const ring = document.getElementById("scoreRing");
+  const ringColor = pct >= 85 ? "var(--ok)" : pct >= 65 ? "var(--primary)" : pct >= 50 ? "var(--gold)" : "var(--err)";
+  ring.style.background = `conic-gradient(${ringColor} ${deg}deg, var(--surface-2) ${deg}deg)`;
+  document.getElementById("resPct").textContent = `${pct}%`;
+  document.getElementById("resPct").style.color = ringColor;
+  document.getElementById("resScore").textContent = `${correct} / ${total}`;
+
+  let title = "", msg = "";
+  if (pct >= 90) { title = "أسطورة التسويق! امتياز مع مرتبة الشرف"; msg = "أداء استثنائي في امتحان صعب جداً. أنت متمكن من أدق الفروق والفخاخ."; }
+  else if (pct >= 80) { title = "ممتاز جداً! مستوى رائع"; msg = "فهمك عميق وممتاز؛ راجع الأخطاء القليلة بالأسفل لضمان الدرجة النهائية."; }
+  else if (pct >= 65) { title = "جيد جداً! خطوة صغيرة للقمة"; msg = "نتيجة طيبة، ركّز على أضعف وحدة في الرسم البياني بالأسفل وأعد امتحان الأخطاء."; }
+  else if (pct >= 50) { title = "مقبول — تحتاج مراجعة مركزة"; msg = "هذا الامتحان مليء بالفخاخ؛ راجع التفسيرات بالأسفل وأعد المحاولة بعد تثبيت المفاهيم."; }
+  else { title = "تحدٍّ قوي! فرصة ممتازة للتعلم"; msg = "لا تقلق من صعوبة الأسئلة؛ راجع كل سؤال مع تفسيره ثم اضغط إعادة الأخطاء."; }
+
+  document.getElementById("resTitle").textContent = title;
+  document.getElementById("resMsg").textContent = msg;
+
+  const retryBtn = document.getElementById("btnRetryWrong");
+  if (wrongList.length > 0) {
+    retryBtn.classList.remove("hidden");
+    retryBtn.textContent = `إعادة الأخطاء فقط (${wrongList.length})`;
+    retryBtn.onclick = () => startExam(wrongList.map(wq => QUESTIONS.find(x => x.id === wq.id)));
+  } else {
+    retryBtn.classList.add("hidden");
+  }
+
+  // Unit bars
+  const bars = document.getElementById("unitBars");
+  bars.innerHTML = "";
+  Object.keys(unitStats).forEach(uName => {
+    const st = unitStats[uName];
+    const uPct = Math.round((st.correct / st.total) * 100);
+    const barColor = uPct >= 80 ? "var(--ok)" : uPct >= 60 ? "var(--primary)" : uPct >= 40 ? "var(--gold)" : "var(--err)";
+    const row = document.createElement("div");
+    row.className = "unit-bar-row";
+    row.innerHTML = `
+      <div class="unit-bar-head">
+        <span>${uName}</span>
+        <span>${st.correct} / ${st.total} (${uPct}%)</span>
+      </div>
+      <div class="bar-track"><div class="bar-fill" style="width:${uPct}%; background:${barColor};"></div></div>
+    `;
+    bars.appendChild(row);
+  });
+
+  
+  // Weakest unit diagnostic
+  let weakUnit = null, weakPct = 101;
+  Object.keys(unitStats).forEach(uName => {
+    const st = unitStats[uName];
+    const p = Math.round((st.correct / st.total) * 100);
+    if (p < weakPct) { weakPct = p; weakUnit = uName; }
+  });
+  const weakBanner = document.getElementById("weakUnitBanner");
+  if (weakUnit && weakPct < 95) {
+    weakBanner.classList.remove("hidden");
+    document.getElementById("weakUnitText").textContent =
+      `أضعف وحدة في هذه المحاولة: ${weakUnit} (${weakPct}%). ننصح بالتركيز عليها أولاً.`;
+    document.getElementById("btnDrillWeak").onclick = () => {
+      document.getElementById("unitSelect").value = weakUnit;
+      startExam(QUESTIONS.filter(x => x.unit === weakUnit));
+    };
+  } else {
+    weakBanner.classList.add("hidden");
+  }
+
+  renderReview("all");
+  document.querySelectorAll("#reviewTabs .tab-btn").forEach(b => {
+    b.classList.toggle("active", b.dataset.filter === "all");
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function renderReview(filter) {
+  currentReviewFilter = filter;
+  const list = document.getElementById("reviewList");
+  const searchVal = (document.getElementById("reviewSearch").value || "").trim().toLowerCase();
+  list.innerHTML = "";
+  const items = state.questions.filter(q => {
+    const ans = state.answers[q.id];
+    if (filter === "wrong" && !(ans !== undefined && ans !== q.answer)) return false;
+    if (filter === "flagged" && !state.flagged[q.id]) return false;
+    if (filter === "unanswered" && ans !== undefined) return false;
+    if (searchVal) {
+      const hay = (q.q + " " + q.exp + " " + q.unit + " " + q.options.join(" ")).toLowerCase();
+      if (!hay.includes(searchVal)) return false;
+    }
+    return true;
+  });
+
+  if (items.length === 0) {
+    list.innerHTML = `<p style="color:var(--muted); text-align:center; padding:18px;">لا توجد أسئلة ضمن هذا الفلتر.</p>`;
+    return;
+  }
+
+  items.forEach(q => {
+    const ans = state.answers[q.id];
+    const ok = ans === q.answer;
+    const origIdx = state.questions.indexOf(q) + 1;
+    const div = document.createElement("div");
+    div.className = `review-item ${ans === undefined ? "" : ok ? "ok" : "err"}`;
+    const userTxt = ans === undefined ? "لم يُجب عن هذا السؤال" : `(${KEYS_AR[ans]}) ${q.options[ans]}`;
+    const corrTxt = `(${KEYS_AR[q.answer]}) ${q.options[q.answer]}`;
+    div.innerHTML = `
+      <div class="ri-q">${origIdx}. ${q.q} <span class="tag" style="margin-inline-start:6px;">${q.unit}</span></div>
+      <div class="ri-ans" style="color:${ans === undefined ? "var(--gold)" : ok ? "var(--ok)" : "var(--err)"}; font-weight:700;">إجابتك: ${userTxt}</div>
+      ${ok ? "" : `<div class="ri-ans" style="color:var(--ok); font-weight:700;">الإجابة الصحيحة: ${corrTxt}</div>`}
+      <div class="ri-exp">${q.exp}</div>
+    `;
+    list.appendChild(div);
+  });
+}
+
+function renderGrid() {
+  const grid = document.getElementById("qGrid");
+  grid.innerHTML = "";
+  state.questions.forEach((q, idx) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "grid-btn";
+    b.textContent = idx + 1;
+    const ans = state.answers[q.id];
+    if (idx === state.current) b.classList.add("current");
+    if (state.flagged[q.id]) b.classList.add("flagged");
+    if (ans !== undefined) {
+      if (state.mode === "training") b.classList.add(ans === q.answer ? "correct" : "wrong");
+      else b.classList.add("answered");
+    }
+    b.addEventListener("click", () => {
+      state.current = idx;
+      navModal.classList.add("hidden");
+      renderQuestion();
+    });
+    grid.appendChild(b);
+  });
+}
+
+// Event bindings
+document.getElementById("btnStart").addEventListener("click", () => startExam(null));
+document.getElementById("btnPrev").addEventListener("click", () => {
+  if (state.current > 0) { state.current--; renderQuestion(); playBeep("tap"); if (window.innerWidth <= 700) window.scrollTo({ top: 0, behavior: "smooth" }); }
+});
+document.getElementById("btnNext").addEventListener("click", () => {
+  if (state.current < state.questions.length - 1) {
+    state.current++;
+    renderQuestion();
+    playBeep("tap");
+    if (window.innerWidth <= 700) window.scrollTo({ top: 0, behavior: "smooth" });
+  } else {
+    openConfirmFinish();
+  }
+});
+document.getElementById("btnFinishTop").addEventListener("click", openConfirmFinish);
+document.getElementById("btnFinishModal").addEventListener("click", () => {
+  navModal.classList.add("hidden");
+  openConfirmFinish();
+});
+document.getElementById("btnCancelFinish").addEventListener("click", () => confirmModal.classList.add("hidden"));
+document.getElementById("btnDoFinish").addEventListener("click", finishExam);
+
+document.getElementById("btnFlag").addEventListener("click", () => {
+  const q = state.questions[state.current];
+  state.flagged[q.id] = !state.flagged[q.id];
+  showToast(state.flagged[q.id] ? "تم تعليم السؤال للمراجعة" : "تمت إزالة التعليم");
+  renderQuestion();
+  saveProgress();
+});
+
+document.getElementById("btnPause").addEventListener("click", () => {
+  state.paused = !state.paused;
+  document.getElementById("btnPause").textContent = state.paused ? "استئناف المؤقت" : "إيقاف مؤقت";
+  showToast(state.paused ? "تم إيقاف المؤقت مؤقتاً" : "تم استئناف المؤقت");
+});
+
+btnGrid.addEventListener("click", () => { renderGrid(); navModal.classList.remove("hidden"); });
+document.getElementById("btnCloseModal").addEventListener("click", () => navModal.classList.add("hidden"));
+navModal.addEventListener("click", e => { if (e.target === navModal) navModal.classList.add("hidden"); });
+confirmModal.addEventListener("click", e => { if (e.target === confirmModal) confirmModal.classList.add("hidden"); });
+
+document.getElementById("btnQuitExam").addEventListener("click", () => {
+  if (state.timerId) { clearInterval(state.timerId); state.timerId = null; }
+  navModal.classList.add("hidden");
+  screenExam.classList.add("hidden");
+  btnGrid.classList.add("hidden");
+  screenStart.classList.remove("hidden");
+});
+
+document.getElementById("btnRestart").addEventListener("click", () => {
+  screenResult.classList.add("hidden");
+  screenStart.classList.remove("hidden");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+document.querySelectorAll("#reviewTabs .tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#reviewTabs .tab-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderReview(btn.dataset.filter);
+  });
+});
+
+// Keyboard shortcuts
+document.addEventListener("keydown", e => {
+  if (screenExam.classList.contains("hidden") || !navModal.classList.contains("hidden") || !confirmModal.classList.contains("hidden")) return;
+  if (["1", "2", "3", "4"].includes(e.key)) {
+    const idx = parseInt(e.key, 10) - 1;
+    if (idx < state.questions[state.current].options.length) selectOption(idx);
+  } else if (e.key === "ArrowLeft") {
+    document.getElementById("btnNext").click();
+  } else if (e.key === "ArrowRight") {
+    document.getElementById("btnPrev").click();
+  } else if (e.key.toLowerCase() === "f") {
+    document.getElementById("btnFlag").click();
+  } else if (e.key.toLowerCase() === "g") {
+    renderGrid(); navModal.classList.remove("hidden");
+  }
+});
+
+const SAVE_KEY = "yh_marketing_150_save_v1";
+let currentReviewFilter = "all";
+
+function saveProgress() {
+  try {
+    if (state.finished || !state.questions.length) {
+      localStorage.removeItem(SAVE_KEY);
+      return;
+    }
+    const payload = {
+      mode: state.mode,
+      unitFilter: state.unitFilter,
+      qIds: state.questions.map(q => q.id),
+      current: state.current,
+      answers: state.answers,
+      flagged: state.flagged,
+      streak: state.streak,
+      timerSec: state.timerSec
+    };
+    localStorage.setItem(SAVE_KEY, JSON.stringify(payload));
+  } catch (e) {}
+}
+
+function checkSavedProgress() {
+  try {
+    const raw = localStorage.getItem(SAVE_KEY);
+    if (!raw) return;
+    const saved = JSON.parse(raw);
+    if (!saved || !Array.isArray(saved.qIds) || !saved.qIds.length) return;
+    const ansCount = Object.keys(saved.answers || {}).length;
+    document.getElementById("resumeText").textContent =
+      `لديك محاولة محفوظة (${ansCount} من ${saved.qIds.length} سؤالاً مُجاباً). هل تريد الاستكمال؟`;
+    document.getElementById("resumeBanner").classList.remove("hidden");
+  } catch (e) {}
+}
+
+document.getElementById("btnResume").addEventListener("click", () => {
+  try {
+    const saved = JSON.parse(localStorage.getItem(SAVE_KEY));
+    if (!saved) return;
+    const byId = {};
+    QUESTIONS.forEach(q => byId[q.id] = q);
+    const restored = saved.qIds.map(id => byId[id]).filter(Boolean);
+    if (!restored.length) return;
+    state.mode = saved.mode || "training";
+    state.unitFilter = saved.unitFilter || "ALL";
+    state.questions = restored;
+    state.current = Math.min(saved.current || 0, restored.length - 1);
+    state.answers = saved.answers || {};
+    state.flagged = saved.flagged || {};
+    state.streak = saved.streak || 0;
+    state.paused = false;
+    state.finished = false;
+    state.timerSec = saved.timerSec || restored.length * 36;
+
+    screenStart.classList.add("hidden");
+    screenResult.classList.add("hidden");
+    screenExam.classList.remove("hidden");
+    btnGrid.classList.remove("hidden");
+    document.getElementById("hudStreak").classList.toggle("hidden", state.mode !== "training");
+    document.getElementById("btnFinishTop").classList.toggle("hidden", state.mode !== "exam");
+    startTimer();
+    renderQuestion();
+  } catch (e) {}
+});
+
+document.getElementById("btnClearSaved").addEventListener("click", () => {
+  try { localStorage.removeItem(SAVE_KEY); } catch (e) {}
+  document.getElementById("resumeBanner").classList.add("hidden");
+});
+
+document.getElementById("reviewSearch").addEventListener("input", () => {
+  renderReview(currentReviewFilter);
+});
+
+checkSavedProgress();
+
+// Touch swipe navigation on mobile (RTL-aware)
+(function setupSwipe() {
+  const card = document.getElementById("questionCard");
+  if (!card) return;
+  let startX = 0, startY = 0, tracking = false;
+  card.addEventListener("touchstart", e => {
+    if (e.touches.length !== 1) return;
+    startX = e.touches[0].clientX;
+    startY = e.touches[0].clientY;
+    tracking = true;
+  }, { passive: true });
+  card.addEventListener("touchend", e => {
+    if (!tracking || screenExam.classList.contains("hidden")) return;
+    tracking = false;
+    const dx = e.changedTouches[0].clientX - startX;
+    const dy = e.changedTouches[0].clientY - startY;
+    if (Math.abs(dx) < 65 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+    if (dx < 0) {
+      // Swipe left -> Next
+      if (state.current < state.questions.length - 1) {
+        state.current++; renderQuestion(); playBeep("tap");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    } else {
+      // Swipe right -> Previous
+      if (state.current > 0) {
+        state.current--; renderQuestion(); playBeep("tap");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    }
+  }, { passive: true });
+})();
+
+</script>
+</body>
+</html>
